@@ -8,6 +8,9 @@ import Preloader from './components/common/Preloader'
 import Home from './pages/Home/Home'
 import About from './pages/About/About'
 import Products from './pages/Products/Products'
+import ProductDetail from './pages/Products/ProductDetail'
+import Wishlist from './pages/Wishlist/Wishlist'
+
 import Contact from './pages/Contact/Contact'
 import NotFound from './pages/NotFound/NotFound'
 
@@ -29,7 +32,10 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/products" element={<Products />} />
-          <Route path="/contact" element={<Contact />} />
+          <Route path="/wishlist" element={<Wishlist />} />
+          
+                <Route path="/products/:slug" element={<ProductDetail />} />
+               <Route path="/contact" element={<Contact />} />
           <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
