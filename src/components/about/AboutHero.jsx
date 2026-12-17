@@ -74,7 +74,7 @@ export default function AboutHero() {
           >
             <Link
               to="/about#manufacturing"
-              className="inline-flex items-center gap-3 rounded-full bg-[#941B1B] px-6 py-3 text-sm font-medium text-white transition-all duration-300 hover:bg-[#741414]"
+              className="inline-flex items-center gap-3 rounded-full bg-[#F6BD4A] px-7 py-3 text-sm font-semibold text-[#24180C] transition-all duration-300 hover:bg-[#E5A934]"
             >
               Our Story
               <ArrowRight size={17} />
@@ -82,7 +82,7 @@ export default function AboutHero() {
 
             <Link
               to="/contact"
-              className="inline-flex items-center rounded-full border border-[#D6AD62] px-7 py-3 text-sm font-medium text-white transition-all duration-300 hover:bg-[#D6AD62] hover:text-[#21150E]"
+              className="inline-flex items-center rounded-full bg-[#F6BD4A] px-7 py-3 text-sm font-semibold text-[#24180C] transition-all duration-300 hover:bg-[#E5A934]"
             >
               Contact Us
             </Link>
