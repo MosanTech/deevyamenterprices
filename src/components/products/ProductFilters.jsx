@@ -14,19 +14,22 @@ function url({ group, category, q }) {
 }
 
 const chip = (active) =>
-  `shrink-0 whitespace-nowrap rounded-full border px-4 py-2 text-sm transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest ${
+  `shrink-0 whitespace-nowrap rounded-full border px-4 py-2 text-sm transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest lg:w-full lg:whitespace-normal lg:rounded-lg lg:text-left ${
     active
       ? 'border-forest bg-forest text-ivory'
       : 'border-sand bg-ivory text-bark hover:border-forest hover:text-forest'
   }`
 
-const row = 'flex gap-2 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:pb-0'
+const row = 'flex gap-2 overflow-x-auto pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden sm:flex-wrap sm:overflow-visible sm:pb-0 lg:flex-col lg:flex-nowrap lg:gap-2'
 
 export default function ProductFilters({ activeGroup, activeCategory, q }) {
   const groupCategories = activeGroup ? categories.filter((c) => c.group === activeGroup) : []
 
   return (
-    <div className="space-y-3">
+    <div className="space-y-4 lg:rounded-2xl lg:border lg:border-sand/80 lg:bg-white/80 lg:p-5 lg:shadow-sm">
+      <p className="hidden border-b border-sand/80 pb-3 text-xs font-semibold uppercase tracking-[0.14em] text-bark-soft lg:block">
+        Browse products
+      </p>
       {/* Level 1: groups */}
       <nav aria-label="Product groups" className={row}>
         <Link to={url({ q })} className={chip(!activeGroup)} aria-current={!activeGroup ? 'true' : undefined}>

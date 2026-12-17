@@ -1,7 +1,7 @@
 import { Link, useSearchParams } from 'react-router-dom'
-import PageIntro from '../../components/common/PageIntro'
 import ProductCard from '../../components/products/ProductCard'
 import ProductFilters from '../../components/products/ProductFilters'
+import productPageBanner from '../../assets/productpagebanner/Eco-Friendly Packaging Showcase.png'
 import { filterProducts, getCategory, getGroupFromSlug } from '../../lib/products'
 
 export default function Products() {
@@ -17,11 +17,23 @@ export default function Products() {
 
   return (
     <>
-      <PageIntro title={title} text={intro} />
-      <section className="container-x section-y">
-        <ProductFilters activeGroup={activeGroup} activeCategory={category?.slug} q={q} />
+      <div className="w-full px-2 pb-4 pt-2 sm:px-3 lg:px-4">
+        <div className="relative aspect-[2/1] w-full overflow-hidden rounded-xl shadow-[0_8px_30px_rgba(91,48,20,0.10)] sm:rounded-2xl lg:aspect-[3/1]">
+          <img src={productPageBanner} alt="Eco-friendly packaging showcase" className="absolute inset-0 block h-full w-full object-cover" />
+        <div className="absolute inset-0 flex flex-col items-center justify-center bg-forest/35 px-4 text-center">
+          <h1 className="font-serif text-3xl text-white drop-shadow-md sm:text-4xl lg:text-5xl">{title}</h1>
+          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white drop-shadow sm:text-lg">{intro}</p>
+        </div>
+        </div>
+      </div>
+      <section className="container-x section-y lg:pt-12">
+        <div className="lg:grid lg:grid-cols-[260px_minmax(0,1fr)] lg:items-start lg:gap-8">
+          <aside className="lg:sticky lg:top-24 lg:-translate-x-6">
+            <ProductFilters activeGroup={activeGroup} activeCategory={category?.slug} q={q} />
+          </aside>
 
-        <p className="mb-5 mt-6 text-sm text-bark-soft" aria-live="polite">
+        <div>
+        <p className="mb-5 mt-6 text-sm text-bark-soft lg:mt-0" aria-live="polite">
           {results.length} {results.length === 1 ? 'product' : 'products'}
         </p>
 
@@ -51,6 +63,8 @@ export default function Products() {
             </div>
           </div>
         )}
+        </div>
+        </div>
 
         <p className="mt-12 text-center text-bark-soft">
           Need custom sizes or bulk quantities?{' '}

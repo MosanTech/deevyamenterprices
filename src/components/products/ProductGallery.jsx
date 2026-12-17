@@ -30,7 +30,7 @@ export default function ProductGallery({ images, name }) {
     if (event.pointerType === 'mouse') {
       updateFocus(event)
       setZoomVisible(true)
-    }
+    } 
   }
 
   function handlePointerLeave(event) {
