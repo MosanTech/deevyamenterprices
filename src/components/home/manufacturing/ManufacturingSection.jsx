@@ -80,12 +80,10 @@ export default function ManufacturingSection() {
             <motion.h2
               variants={fadeUp}
               id="mfg-heading"
-              className="mt-5 max-w-2xl font-serif text-3xl font-medium leading-[1.12] tracking-tight text-[#F8F4E9] sm:mt-6 sm:text-4xl lg:text-[2.8rem] xl:text-5xl"
+              className="mt-5 max-w-2xl font-serif text-[1.8rem] font-normal leading-tight tracking-tight text-[#F8F4E9] sm:mt-6 sm:text-4xl lg:text-5xl"
             >
-              Manufacturing Excellence at{' '}
-              <span className="italic text-[#D6AD62]">
-                ADPS Packaging Co.
-              </span>
+              <span className="italic text-[#D6AD62]">Manufacturing Excellence</span>{' '}
+              at ADPS Packaging Co.
             </motion.h2>
 
             <motion.p

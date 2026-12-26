@@ -50,10 +50,8 @@ export default function WhyChooseUsSection() {
           transition={{ duration: 0.7 }}
           className="mb-10 text-center sm:mb-12"
         >
-          <h2 className="font-serif text-3xl font-semibold tracking-tight text-[#351018] sm:text-4xl lg:text-5xl">
-            <span className="italic text-[#B58A3C]">
-              Why
-            </span>{' '}
+          <h2 className="font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl">
+            <span className="italic text-[#C49A43]">Why</span>{' '}
             Choose Us
           </h2>
 

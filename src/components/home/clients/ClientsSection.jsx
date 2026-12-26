@@ -38,12 +38,10 @@ export default function ClientsSection() {
 
             <motion.h2
               variants={fadeUp}
-              className="mt-6 max-w-2xl font-serif text-3xl leading-tight text-[#F8F2E5] sm:text-4xl xl:text-5xl"
+              className="mt-6 max-w-2xl font-serif text-[1.8rem] leading-tight tracking-tight text-[#F8F2E5] sm:text-4xl lg:text-5xl"
             >
-              A Strong Foundation Of Trust,
-              <span className="block italic text-[#D6AD72]">
-                A Future of Excellence.
-              </span>
+              <span className="italic text-[#D6AD72]">A Strong Foundation Of Trust,</span>{' '}
+              A Future of Excellence.
             </motion.h2>
 
             <motion.p
@@ -76,9 +74,10 @@ export default function ClientsSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="mb-8 text-center font-serif text-3xl text-[#301A12] sm:text-4xl lg:text-5xl"
+            className="mb-8 text-center font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl"
           >
-            Esteemed Customers
+            <span className="italic text-[#C49A43]">Esteemed</span>{' '}
+            Customers
           </motion.h2>
 
           <motion.div

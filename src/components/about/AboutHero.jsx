@@ -35,9 +35,10 @@ export default function AboutHero() {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="inline-flex rounded-full bg-[#941B1B] px-4 py-2 text-xs font-semibold uppercase tracking-wider text-white"
+            className="inline-flex items-center gap-3 text-xs font-medium uppercase tracking-[0.24em] text-[#F2D48D] sm:text-sm"
           >
             About Us
+            <span aria-hidden="true" className="h-px w-14 bg-[#D6AD62] sm:w-20" />
           </motion.span>
 
           {/* Heading */}
@@ -45,12 +46,10 @@ export default function AboutHero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
-            className="mt-6 font-serif text-4xl font-medium leading-[1.12] text-[#F8F4E9] sm:text-5xl lg:text-6xl"
+            className="mt-5 max-w-3xl font-serif text-[2.55rem] font-normal leading-[0.98] tracking-[-0.035em] text-[#F8F4E9] sm:text-5xl lg:text-6xl xl:text-7xl"
           >
-            Divyam Enterprises
-            <span className="text-[#D6AD62]"> & </span>
-            <br />
-            ADPS Packaging Co.
+            <span className="block">Divyam Enterprises</span>
+            <span className="mt-1 block text-[#F6BD4A]">&amp; ADPS Packaging Co.</span>
           </motion.h1>
 
           {/* Description */}
@@ -58,7 +57,7 @@ export default function AboutHero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3 }}
-            className="mt-6 max-w-2xl text-sm leading-7 text-white/85 sm:text-base sm:leading-8"
+            className="mt-6 max-w-xl text-base leading-relaxed text-white/85 sm:text-lg sm:leading-8"
           >
             A combined strength of manufacturing and distribution,
             delivering reliable packaging solutions for the food

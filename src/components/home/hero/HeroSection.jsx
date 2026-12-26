@@ -43,7 +43,7 @@ export default function HeroSection() {
             animate={{ opacity: 1, transition: { duration: 0.8, ease } }}
             exit={{ opacity: 0, transition: { duration: 0.8, ease } }}
             className="absolute inset-0 block h-full w-full object-cover"
-            fetchPriority={activeBanner === 0 ? 'high' : 'auto'}
+            fetchpriority={activeBanner === 0 ? 'high' : 'auto'}
           />
         </AnimatePresence>
       </div>

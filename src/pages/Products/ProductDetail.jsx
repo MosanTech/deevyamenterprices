@@ -60,6 +60,7 @@ export default function ProductDetail() {
   const specs = product.specs ? Object.entries(product.specs) : []
   const features = product.features || []
   const related = getRelatedProducts(product)
+  const [productTitleAccent, ...productTitleRest] = product.name.split(/\s+/)
 
   return (
     <>
@@ -85,7 +86,10 @@ export default function ProductDetail() {
         <div>
           {category && <p className="text-sm font-medium text-gold-deep">{category.name}</p>}
           <div className="mt-1 flex items-start justify-between gap-4">
-            <h1 className="font-serif text-3xl leading-tight text-forest sm:text-4xl">{product.name}</h1>
+            <h1 className="font-serif text-[1.8rem] leading-tight tracking-tight text-forest sm:text-4xl lg:text-5xl">
+              <span className="italic text-[#C49A43]">{productTitleAccent}</span>{' '}
+              {productTitleRest.join(' ')}
+            </h1>
             <button
               type="button"
               onClick={() => toggle(product.slug)}

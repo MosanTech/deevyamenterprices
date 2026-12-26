@@ -23,7 +23,8 @@ import Navbar from './Navbar'
 import Footer from './Footer'
 import MobileQuickNav from './MobileQuickNav'
 import SmoothScroll from './SmoothScroll'
+import ScrollReveal from './ScrollReveal'
 
 export default function MainLayout() {
-  return <div className="flex min-h-screen flex-col"><SmoothScroll /><Navbar /><main className="flex-1"><Outlet /></main><Footer /><MobileQuickNav /></div>
+  return <div className="flex min-h-screen flex-col"><SmoothScroll /><Navbar /><main className="page-content flex-1"><ScrollReveal observeSections><Outlet /></ScrollReveal></main><Footer /><MobileQuickNav /></div>
 }

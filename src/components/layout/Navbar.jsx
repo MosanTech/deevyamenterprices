@@ -539,7 +539,7 @@ function AnnouncementBar() {
           >
             {row.map((text, i) => (
               <span key={i} className="flex items-center text-[13px] font-medium">
-                <span className="px-10">{text}</span>
+                <span className="px-5">{text}</span>
                 <span aria-hidden="true" className="h-1 w-1 rounded-full bg-gold" />
               </span>
             ))}

@@ -48,11 +48,11 @@ export default function JourneySection() {
           transition={{ duration: 0.7 }}
         >
           <h2
-            className="text-[2rem] font-medium leading-[1.12] tracking-[-0.045em] text-[#351018] sm:text-[2.6rem]"
+            className="font-serif text-[1.8rem] font-normal leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl"
             style={{ fontFamily: 'Georgia, "Times New Roman", serif' }}
           >
-            <span className="font-normal italic text-[#B58A3C]">Our</span>{' '}
-            <span className="font-normal">Journey</span>
+            <span className="italic text-[#C49A43]">Our</span>{' '}
+            Journey
           </h2>
 
           <p className="mt-4 max-w-md text-sm leading-7 text-[#29231E] sm:mt-5 sm:text-base sm:leading-8">

@@ -39,7 +39,7 @@ export default function FeaturedProductsSection() {
           </span>
 
           <h2
-            className="font-serif text-3xl leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl"
+            className="font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl"
           >
             <span className="italic text-[#C49A43]">Featured</span>{' '}
             Products

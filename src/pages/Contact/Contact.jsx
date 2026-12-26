@@ -14,9 +14,10 @@ export default function ContactPage() {
   const active = ENQUIRY_TYPES.find((t) => t.id === selected)
 
   function choose(type) {
-    setSelected(type)
+    const nextType = selected === type ? null : type
+    setSelected(nextType)
     // On phones the form opens below the options, so bring it into view.
-    if (window.matchMedia('(max-width: 1023px)').matches) {
+    if (nextType && window.matchMedia('(max-width: 1023px)').matches) {
       window.setTimeout(() => panelRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 120)
     }
   }
@@ -28,7 +29,10 @@ export default function ContactPage() {
       <section id="enquiry-options" className="scroll-mt-24 bg-cream/60 py-14 sm:py-20 lg:py-24">
         <div className="container-x">
           <header className="max-w-2xl">
-            <h2 className="font-serif text-3xl leading-tight sm:text-4xl lg:text-5xl">Tell us what you need</h2>
+            <h2 className="font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl">
+              <span className="italic text-[#C49A43]">Tell us</span>{' '}
+              what you need
+            </h2>
             <p className="mt-4 text-base leading-relaxed text-bark/75">
               Choose the type of enquiry and fill in the form. We will get back to you on the number or email you share.
             </p>

@@ -40,7 +40,7 @@ export default function EnquirySelector({ selected, onSelect }) {
               }`}
             >
               <input
-                type="radio"
+                type="checkbox"
                 name="enquiry-type"
                 value={type.id}
                 checked={checked}

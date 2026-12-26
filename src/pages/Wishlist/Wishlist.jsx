@@ -9,7 +9,10 @@ export default function Wishlist() {
   return (
     <>
       <section className="container-x section-y">
-        <h1 className="mb-5 font-serif text-3xl font-semibold text-[#800000] sm:text-4xl">My Wishlist</h1>
+        <h1 className="mb-5 font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl">
+          <span className="italic text-[#C49A43]">My</span>{' '}
+          Wishlist
+        </h1>
         <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
           <p className="text-sm text-bark-soft" aria-live="polite">
             {count} {count === 1 ? 'product' : 'products'} saved

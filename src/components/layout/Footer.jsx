@@ -266,12 +266,12 @@ export default function Footer() {
       />
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-ivory/65" />
 
-      <div className="container-x pt-12 sm:pt-14 lg:pt-16">
+      <div className="container-x pt-9 sm:pt-10 lg:pt-12">
         {/* Main columns */}
-        <div className="grid gap-10 sm:grid-cols-2 sm:gap-x-10 lg:grid-cols-[1.05fr_0.6fr_1.1fr_1.5fr] lg:gap-x-12">
+        <div className="grid gap-7 sm:grid-cols-2 sm:gap-x-8 lg:grid-cols-[1.05fr_0.6fr_1.1fr_1.5fr] lg:gap-x-8">
           {/* Brand */}
           <div>
-            <div className="flex flex-wrap items-center gap-3">
+            <div className="flex flex-wrap items-center gap-2.5">
               <span className="rounded-xl bg-white px-3 py-2 shadow-soft">
                 <img src={logo} alt="Divyam Enterprises" className="h-10 w-auto object-contain" />
               </span>
@@ -279,11 +279,11 @@ export default function Footer() {
                 <img src={adpsLogo} alt="ADPS Packaging Co." className="h-7 w-auto object-contain" />
               </span>
             </div>
-            <p className="mt-5 max-w-sm text-[15px] leading-relaxed text-black">
+            <p className="mt-3 max-w-sm text-sm leading-relaxed text-black sm:text-[15px]">
               Wholesale disposable products, food packaging and hospitality supplies. Paper cups and glasses manufactured by ADPS Packaging Co.
             </p>
-            <div className="mt-5">
-              <p className={`${labelCls} mb-3`}>Find us on</p>
+            <div className="mt-3">
+              <p className={`${labelCls} mb-2`}>Find us on</p>
               <ul className="flex flex-wrap gap-2">
                 {SOCIALS.map((s) => (
                   <li key={s.label}>
@@ -291,7 +291,7 @@ export default function Footer() {
                       href={s.href}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-full border border-sand bg-ivory px-4 py-2 text-sm text-black transition-colors hover:border-[#800000] hover:bg-[#800000] hover:text-ivory focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#800000]"
+                      className="inline-flex items-center gap-1.5 rounded-full border border-sand bg-ivory px-3 py-1.5 text-[13px] text-black transition-colors hover:border-[#800000] hover:bg-[#800000] hover:text-ivory focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#800000]"
                     >
                       {s.label}
                       <ExternalLink size={13} aria-hidden="true" />
@@ -306,7 +306,7 @@ export default function Footer() {
           {/* Quick links */}
           <nav aria-label="Quick links">
             <h3 className={headCls}>Quick links</h3>
-            <ul className="mt-3 space-y-1.5">
+            <ul className="mt-2 space-y-1">
               <li><Link to={ROUTES.home} className={linkCls}>Home</Link></li>
               <li><Link to={ROUTES.products} className={linkCls}>All products</Link></li>
               <li><Link to={ROUTES.customize} className={linkCls}>Customize your order</Link></li>
@@ -317,11 +317,11 @@ export default function Footer() {
           {/* Products by group (2x2 on phones, stacked on larger screens) */}
           <nav aria-label="Product categories">
             <h3 className={headCls}>Products</h3>
-            <div className="mt-3 grid grid-cols-2 gap-x-5 gap-y-5 sm:grid-cols-1">
+            <div className="mt-2 grid grid-cols-2 gap-x-5 gap-y-3 sm:grid-cols-1">
               {categoryGroups.map((group) => (
                 <div key={group}>
-                  <p className="mb-1.5 text-xs font-medium uppercase tracking-wider text-[#800000]">{group}</p>
-                  <ul className="space-y-1">
+                  <p className="mb-1 text-xs font-medium uppercase tracking-wider text-[#800000]">{group}</p>
+                  <ul className="space-y-0.5">
                     {categories.filter((c) => c.group === group).map((c) => (
                       <li key={c.slug}>
                         <Link to={`${ROUTES.products}?category=${c.slug}`} className={`${linkCls} text-sm sm:text-[15px]`}>{c.name}</Link>
@@ -336,7 +336,7 @@ export default function Footer() {
           {/* Contact + small map */}
           <div className="sm:col-span-2 lg:col-span-1">
             <h3 className={headCls}>Contact</h3>
-            <ul className="mt-3 space-y-4 text-[15px] text-black">
+            <ul className="mt-2 space-y-2.5 text-sm leading-relaxed text-black sm:text-[15px]">
               <li className="flex gap-3">
                 <Store size={18} className="mt-0.5 shrink-0 text-gold-deep" aria-hidden="true" />
                 <span>
@@ -371,20 +371,20 @@ export default function Footer() {
               </li>
             </ul>
 
-            <div className="mt-5 overflow-hidden rounded-xl border border-sand bg-ivory shadow-soft">
+            <div className="mt-3 overflow-hidden rounded-xl border border-sand bg-ivory shadow-soft">
               <iframe
                 title="Divyam Enterprises shop location on Google Maps"
                 src={MAP_EMBED}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 allowFullScreen
-                className="block h-40 w-full border-0 sm:h-44"
+                className="block h-32 w-full border-0 sm:h-36"
               />
               <a
                 href={MAP_DIRECTIONS}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 border-t border-sand bg-ivory px-4 py-2.5 text-sm font-medium text-black transition-colors hover:bg-[#800000] hover:text-ivory focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#800000]"
+                className="flex items-center justify-center gap-2 border-t border-sand bg-ivory px-4 py-2 text-sm font-medium text-black transition-colors hover:bg-[#800000] hover:text-ivory focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-[#800000]"
               >
                 <Navigation size={15} aria-hidden="true" /> Get directions
                 <span className="sr-only">(opens in a new tab)</span>
@@ -394,7 +394,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar: compact */}
-        <div className="mt-10 flex flex-col items-center gap-2 border-t border-sand/80 py-4 text-center text-xs text-black sm:flex-row sm:justify-between sm:text-left sm:text-[13px]">
+        <div className="mt-6 flex flex-col items-center gap-2 border-t border-sand/80 py-3 text-center text-xs text-black sm:flex-row sm:justify-between sm:text-left sm:text-[13px]">
           <p>© {new Date().getFullYear()} Divyam Enterprises. All rights reserved.</p>
           <p>
             Designed and developed by{' '}
