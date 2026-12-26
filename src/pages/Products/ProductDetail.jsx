@@ -37,7 +37,6 @@ export default function ProductDetail() {
 
   // new product -> start from top, first size, correct page title
   useEffect(() => {
-    window.scrollTo(0, 0)
     setVariantIndex(0)
   }, [slug])
 
