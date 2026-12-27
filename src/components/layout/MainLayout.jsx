@@ -24,7 +24,8 @@ import Footer from './Footer'
 import MobileQuickNav from './MobileQuickNav'
 import SmoothScroll from './SmoothScroll'
 import ScrollReveal from './ScrollReveal'
+import WhatsAppFloat from './WhatsAppFloat'
 
 export default function MainLayout() {
-  return <div className="flex min-h-screen flex-col"><SmoothScroll /><Navbar /><main className="page-content flex-1"><ScrollReveal observeSections><Outlet /></ScrollReveal></main><Footer /><MobileQuickNav /></div>
+  return <div className="flex min-h-screen flex-col"><SmoothScroll /><Navbar /><main className="page-content flex-1"><ScrollReveal observeSections><Outlet /></ScrollReveal></main><Footer /><WhatsAppFloat /><MobileQuickNav /></div>
 }
