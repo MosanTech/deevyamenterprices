@@ -52,13 +52,11 @@ export default function JourneySection() {
             style={{ fontFamily: 'Georgia, "Times New Roman", serif' }}
           >
             <span className="italic text-[#C49A43]">Our</span>{' '}
-            Journey
+            Business Journey
           </h2>
 
           <p className="mt-4 max-w-md text-sm leading-7 text-[#29231E] sm:mt-5 sm:text-base sm:leading-8">
-            From manufacturing to wholesale distribution, we have
-            grown with a clear vision — to provide quality, reliable
-            and sustainable packaging solutions for businesses.
+            Our work brings paper cup manufacturing together with wholesale distribution of packaging and hospitality essentials for business buyers.
           </p>
 
           {/* Decorative Divider */}

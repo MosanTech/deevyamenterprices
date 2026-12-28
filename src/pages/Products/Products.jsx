@@ -3,6 +3,7 @@ import ProductCard from '../../components/products/ProductCard'
 import ProductFilters from '../../components/products/ProductFilters'
 import productPageBanner from '../../assets/productpagebanner/Eco-Friendly Packaging Showcase.png'
 import { filterProducts, getCategory, getGroupFromSlug } from '../../lib/products'
+import SEO from '../../components/common/SEO'
 
 export default function Products() {
   const [params] = useSearchParams()
@@ -14,12 +15,16 @@ export default function Products() {
 
   const title = category ? category.name : activeGroup || 'Our Products'
   const intro = 'Packaging, disposables and hospitality supplies for food and hospitality businesses.'
+  const seoDescription = category
+    ? `Explore ${category.name.toLowerCase()} for restaurants, hotels, cafes and food service businesses from Divyam Enterprises.`
+    : 'Browse commercial food packaging, disposable products and hospitality supplies for hotels, restaurants, cafes and food businesses.'
 
   return (
     <>
+      <SEO title={`${title} | Commercial Packaging Supplies`} description={seoDescription} image={productPageBanner} />
       <div className="w-full px-2 pb-4 pt-2 sm:px-3 lg:px-4">
         <div className="relative aspect-[2/1] w-full overflow-hidden rounded-xl shadow-[0_8px_30px_rgba(91,48,20,0.10)] sm:rounded-2xl lg:aspect-[3/1]">
-          <img src={productPageBanner} alt="Eco-friendly packaging showcase" className="absolute inset-0 block h-full w-full object-cover" />
+          <img src={productPageBanner} alt="Food packaging and disposable supplies for hospitality businesses" className="absolute inset-0 block h-full w-full object-cover" />
         <div className="absolute inset-0 flex flex-col items-center justify-center bg-forest/35 px-4 text-center">
           <h1 className="font-serif text-[1.8rem] leading-tight tracking-tight text-white drop-shadow-md sm:text-4xl lg:text-5xl">
             <span className="italic text-[#D6AD62]">{title.split(' ')[0]}</span>{' '}

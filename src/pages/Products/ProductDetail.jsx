@@ -5,6 +5,7 @@ import ProductGallery from '../../components/products/ProductGallery'
 import OrderForm from '../../components/products/OrderForm'
 import ProductCard from '../../components/products/ProductCard'
 import { SITE_CONFIG } from '../../data/siteConfig'
+import SEO from '../../components/common/SEO'
 import { useWishlist } from '../../lib/wishlist'
 import {
   formatNumber,
@@ -40,15 +41,6 @@ export default function ProductDetail() {
     setVariantIndex(0)
   }, [slug])
 
-  useEffect(() => {
-    if (!product) return undefined
-    const previous = document.title
-    document.title = `${product.name} | ${SITE_CONFIG.businessName}`
-    return () => {
-      document.title = previous
-    }
-  }, [product])
-
   if (!product) return <NotFound />
 
   const category = getCategory(product.category)
@@ -64,6 +56,7 @@ export default function ProductDetail() {
 
   return (
     <>
+      <SEO title={`${product.name} | ${category?.name || 'Food Packaging'}`} description={getShortDescription(product)} type="product" image={images[0]} />
       <div className="container-x pt-6 sm:pt-8">
         <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-1 text-sm text-bark-soft">
           <Link to="/" className="hover:text-forest">Home</Link>

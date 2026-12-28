@@ -83,7 +83,7 @@ export default function CustomizationSection() {
       onMouseLeave={() => setPaused(false)}
       onTouchStart={() => setPaused(true)}
       onTouchEnd={() => setPaused(false)}
-      aria-label="Explore our customization"
+      aria-label="The Divyam Showroom"
     >
       {/* Soft background overlay */}
       <div className="pointer-events-none absolute inset-0 -z-10 bg-[#FFF9ED]/15" />
@@ -99,7 +99,7 @@ export default function CustomizationSection() {
           className="mb-8 text-center sm:mb-12 lg:mb-14"
         >
           <span className="inline-block font-serif text-sm font-bold uppercase tracking-[0.13em] text-[#941B1B] sm:text-base lg:text-xl">
-            Explore Our Products
+            The Divyam Showroom
           </span>
 
           <div className="mx-auto mt-3 h-[2px] w-20 bg-[#C49A43] sm:w-28" />

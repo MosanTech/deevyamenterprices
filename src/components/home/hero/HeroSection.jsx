@@ -7,9 +7,9 @@ import packagingBanner from '../../../assets/hero/Packaging & Disposable Solutio
 import { ease } from '../../../lib/motion'
 
 const banners = [
-  { src: heroBanner, alt: 'Kraft packaging products and disposable food containers' },
-  { src: storeBanner, alt: 'Divyam Enterprises store banner' },
-  { src: packagingBanner, alt: 'Packaging and disposable solutions' },
+  { src: heroBanner, alt: 'Food packaging and disposable supplies for business service' },
+  { src: storeBanner, alt: 'Divyam Enterprises packaging and hospitality supply store' },
+  { src: packagingBanner, alt: 'Commercial packaging and disposable product range' },
 ]
 
 export default function HeroSection() {
@@ -33,6 +33,7 @@ export default function HeroSection() {
       className="w-full px-2 pb-4 pt-2 sm:px-3 lg:px-4"
       aria-label="Introduction"
     >
+      <h1 className="sr-only">Packaging Excellence. Built for Business.</h1>
       <div className="relative aspect-[2/1] w-full overflow-hidden rounded-xl shadow-[0_8px_30px_rgba(91,48,20,0.10)] sm:rounded-2xl">
         <AnimatePresence initial={false}>
           <motion.img

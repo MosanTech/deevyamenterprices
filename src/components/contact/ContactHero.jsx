@@ -7,6 +7,7 @@ export default function ContactHero() {
       aria-label="Divyam Enterprises contact banner"
       className="w-full px-2 pb-4 pt-2 sm:px-3 lg:px-4"
     >
+      <h1 className="sr-only">Let’s Build a Partnership</h1>
       <div className="relative aspect-[2/1] w-full overflow-hidden rounded-xl shadow-[0_8px_30px_rgba(91,48,20,0.10)] sm:rounded-2xl">
         <motion.img
           src={contactBannerImage}

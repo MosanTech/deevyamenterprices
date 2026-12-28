@@ -86,8 +86,8 @@ export default function OrderForm({ product, variant }) {
       noValidate
       className="scroll-mt-40 rounded-2xl border border-sand/80 bg-cream/60 p-5 sm:p-6"
     >
-      <h2 className="font-serif text-xl text-forest">Order this product</h2>
-      <p className="mt-1 text-sm text-bark-soft">Fill in your details. Your order opens on WhatsApp and we continue from there.</p>
+      <h2 className="font-serif text-xl text-forest">Enquire About This Product</h2>
+      <p className="mt-1 text-sm text-bark-soft">Share your quantity and contact details. Your enquiry opens on WhatsApp so we can discuss the order.</p>
 
       <div className="mt-5 grid gap-4 sm:grid-cols-2">
         <Field

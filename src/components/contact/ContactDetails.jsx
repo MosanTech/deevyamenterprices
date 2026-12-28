@@ -24,8 +24,8 @@ export default function ContactDetails() {
       <div className="container-x grid gap-10 py-14 sm:py-20 lg:grid-cols-[1fr_1.05fr] lg:gap-14 lg:py-24">
         <div>
           <h2 id="direct-contact-heading" className="font-serif text-[1.8rem] leading-tight tracking-tight text-ivory sm:text-4xl lg:text-5xl">
-            <span className="italic text-[#D6AD62]">Prefer a direct</span>{' '}
-            conversation?
+            <span className="italic text-[#D6AD62]">Talk with</span>{' '}
+            Our Team
           </h2>
           <p className="mt-3 max-w-md text-[15px] leading-relaxed text-ivory/75">
             Call or visit us for product information, supply discussions or help choosing the right packaging.

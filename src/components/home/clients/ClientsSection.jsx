@@ -40,16 +40,15 @@ export default function ClientsSection() {
               variants={fadeUp}
               className="mt-6 max-w-2xl font-serif text-[1.8rem] leading-tight tracking-tight text-[#F8F2E5] sm:text-4xl lg:text-5xl"
             >
-              <span className="italic text-[#D6AD72]">A Strong Foundation Of Trust,</span>{' '}
-              A Future of Excellence.
+              <span className="italic text-[#D6AD72]">Our Client</span>{' '}
+              Portfolio
             </motion.h2>
 
             <motion.p
               variants={fadeUp}
               className="mt-5 max-w-2xl text-sm leading-7 text-[#E8E1D5] sm:text-base"
             >
-              Building long-term partnerships through quality, reliability
-              and dependable packaging solutions for businesses.
+              We supply packaging and hospitality essentials to businesses across hotels, restaurants, cafes and food service.
             </motion.p>
 
             <motion.div
@@ -57,11 +56,10 @@ export default function ClientsSection() {
               className="mt-8 border-t border-[#C4A56C]/40 pt-7"
             >
               <p className="font-serif text-2xl text-[#E3C58F] sm:text-3xl">
-                Trusted Business Partnerships
+                Business Relationships
               </p>
               <p className="mt-3 max-w-lg text-sm leading-7 text-[#E8E1D5]/80 sm:text-base">
-                We value every relationship and aim to deliver consistent
-                service to hotels, restaurants, cafes and other businesses.
+                We value every client relationship and work to support day-to-day supply needs with a broad product range.
               </p>
             </motion.div>
           </motion.div>
@@ -76,8 +74,8 @@ export default function ClientsSection() {
             transition={{ duration: 0.7 }}
             className="mb-8 text-center font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl"
           >
-            <span className="italic text-[#C49A43]">Esteemed</span>{' '}
-            Customers
+            <span className="italic text-[#C49A43]">Our Client</span>{' '}
+            Portfolio
           </motion.h2>
 
           <motion.div

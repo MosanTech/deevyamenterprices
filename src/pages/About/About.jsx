@@ -7,6 +7,7 @@ import WhyChooseUsSection from '../../components/about/WhyChooseUsSection'
 import CustomizationSection from '../../components/home/customization/CustomizationSection'
 
 import ReviewsSection from '../../components/home/reviews/ReviewsSection'
+import SEO from '../../components/common/SEO'
 
 
 
@@ -14,6 +15,7 @@ import ReviewsSection from '../../components/home/reviews/ReviewsSection'
 export default function About() {
   return (
     <main>
+      <SEO title="About Our Packaging and Distribution Business" description="Learn how Divyam Enterprises supplies packaging and hospitality essentials, alongside paper cup and paper glass manufacturing by ADPS Packaging Co." />
       <AboutHero />
       <ClientsMarquee />
       <CompanyOverviewSection />

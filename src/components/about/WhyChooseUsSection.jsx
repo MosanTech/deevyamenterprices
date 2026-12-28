@@ -51,8 +51,8 @@ export default function WhyChooseUsSection() {
           className="mb-10 text-center sm:mb-12"
         >
           <h2 className="font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl">
-            <span className="italic text-[#C49A43]">Why</span>{' '}
-            Choose Us
+            <span className="italic text-[#C49A43]">The Divyam</span>{' '}
+            Advantage
           </h2>
 
           {/* Decorative Divider */}

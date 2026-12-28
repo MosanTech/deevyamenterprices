@@ -17,7 +17,7 @@ export const products = [
       "150ml",
       "250ml"
     ],
-    "description": "High-quality disposable kraft paper cups suitable for tea, coffee and other hot or cold beverages. Ideal for cafes, restaurants, offices and takeaway businesses."
+    "description": "Kraft paper cups for serving tea, coffee and other hot or cold beverages. A practical beverage packaging option for cafes, restaurants, offices and takeaway businesses."
   },
   {
     "sku": "DE-CON-002",
@@ -33,7 +33,7 @@ export const products = [
       "750ml",
       "1000ml"
     ],
-    "description": "Durable food packaging containers designed for takeaway meals, food delivery and restaurant service. Practical packaging for snacks, rice dishes and other food items."
+    "description": "Paper food containers for takeaway meals, food delivery and restaurant service. Suitable for packing snacks, rice dishes and a range of prepared foods."
   },
   {
     "sku": "DE-TRY-003",
@@ -49,7 +49,7 @@ export const products = [
       "Medium",
       "Large"
     ],
-    "description": "Lightweight disposable food trays suitable for serving fries, snacks, fast food and street food. Designed for convenient food presentation and takeaway use."
+    "description": "Disposable paper food trays for serving fries, snacks and fast food. Designed for convenient food presentation at takeaway counters and food service businesses."
   },
   {
     "sku": "DE-PIZ-004",
@@ -65,7 +65,7 @@ export const products = [
       "9 inch",
       "12 inch"
     ],
-    "description": "Strong corrugated paperboard pizza boxes designed for takeaway and delivery. Helps protect pizzas during handling and transportation."
+    "description": "Corrugated pizza boxes for takeaway and delivery orders. The paperboard construction helps protect pizzas during handling and transport."
   },
   {
     "sku": "DE-BAG-005",
@@ -81,6 +81,6 @@ export const products = [
       "Medium",
       "Large"
     ],
-    "description": "Reusable-style kraft paper carry bags suitable for retail stores, bakeries, cafes and takeaway packaging. Available in multiple sizes for different business requirements."
+    "description": "Kraft paper carry bags for retail, bakery, cafe and takeaway orders. Multiple size options support a range of business packaging requirements."
   }
 ]

@@ -76,7 +76,7 @@ export default function CategoriesSection() {
             variants={fadeUp}
             className="mb-3 inline-flex rounded-full bg-[#941B1B] px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.15em] text-white sm:px-4 sm:py-2 sm:text-xs"
           >
-            Shop By Category
+            Packaging for Business
           </motion.span>
 
           <motion.h2
@@ -85,17 +85,16 @@ export default function CategoriesSection() {
             className="font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl"
           >
             <span className="italic text-[#C49A43]">
-              Our Product
+              The Packaging
             </span>{' '}
-            Categories
+            Portfolio
           </motion.h2>
 
           <motion.p
             variants={fadeUp}
             className="mt-3 max-w-2xl text-xs leading-relaxed text-[#70695F] sm:mt-4 sm:text-base"
           >
-            Packaging, disposables and supplies for hotels,
-            restaurants, cafes, caterers and food businesses.
+            Explore commercial food packaging, beverage essentials and hospitality supplies for hotels, restaurants, cafes and food businesses.
           </motion.p>
         </motion.div>
 

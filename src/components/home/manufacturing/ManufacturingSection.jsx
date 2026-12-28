@@ -82,17 +82,15 @@ export default function ManufacturingSection() {
               id="mfg-heading"
               className="mt-5 max-w-2xl font-serif text-[1.8rem] font-normal leading-tight tracking-tight text-[#F8F4E9] sm:mt-6 sm:text-4xl lg:text-5xl"
             >
-              <span className="italic text-[#D6AD62]">Manufacturing Excellence</span>{' '}
-              at ADPS Packaging Co.
+              <span className="italic text-[#D6AD62]">Made with</span>{' '}
+              Precision
             </motion.h2>
 
             <motion.p
               variants={fadeUp}
               className="mt-5 max-w-2xl text-sm leading-7 text-[#E5E0D5]/90 sm:mt-6 sm:text-base sm:leading-8"
             >
-              ADPS Packaging Co. is our manufacturing company, specializing in
-              paper glasses and paper cups. Divyam Enterprises handles wholesale
-              and distribution, so what we make reaches your business directly.
+              ADPS Packaging Co. manufactures paper cups and paper glasses, while Divyam Enterprises supports wholesale distribution of packaging and hospitality supplies to businesses.
             </motion.p>
 
             <motion.div variants={fadeUp} className="mt-5 sm:mt-6">
@@ -100,7 +98,7 @@ export default function ManufacturingSection() {
                 href="#manufacturing"
                 className="group inline-flex items-center gap-2 border-b border-[#B99A62]/50 pb-2 text-sm font-medium text-[#E8D6AE] transition-colors hover:text-white"
               >
-                Discover Our Manufacturing
+                Explore Our Manufacturing
                 <span className="transition-transform duration-300 group-hover:translate-x-1">
                   →
                 </span>

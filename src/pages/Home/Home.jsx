@@ -6,11 +6,13 @@ import ManufacturingSection from '../../components/home/manufacturing/Manufactur
 import CustomizationSection from '../../components/home/customization/CustomizationSection'
 import ClientsSection from '../../components/home/clients/ClientsSection'
 import ReviewsSection from '../../components/home/reviews/ReviewsSection'
+import SEO from '../../components/common/SEO'
 
 
 export default function Home() {
   return (
     <>
+      <SEO title="Commercial Packaging & Hospitality Supplies" description="Explore food packaging, paper cups and hospitality supplies from Divyam Enterprises, serving hotels, restaurants, cafes and food businesses." />
       <HeroSection />
       <ClientsMarquee />
       <CategoriesSection />

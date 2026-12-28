@@ -280,7 +280,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="mt-3 max-w-sm text-sm leading-relaxed text-black sm:text-[15px]">
-              Wholesale disposable products, food packaging and hospitality supplies. Paper cups and glasses manufactured by ADPS Packaging Co.
+              Commercial food packaging, disposables and hospitality supplies for business buyers. Paper cups and paper glasses are manufactured by ADPS Packaging Co.
             </p>
             <div className="mt-3">
               <p className={`${labelCls} mb-2`}>Find us on</p>
@@ -309,8 +309,8 @@ export default function Footer() {
             <ul className="mt-2 space-y-1">
               <li><Link to={ROUTES.home} className={linkCls}>Home</Link></li>
               <li><Link to={ROUTES.products} className={linkCls}>All products</Link></li>
-              <li><Link to={ROUTES.customize} className={linkCls}>Customize your order</Link></li>
-              <li><Link to={ROUTES.wishlist} className={linkCls}>Liked products</Link></li>
+              <li><Link to={ROUTES.customize} className={linkCls}>Business enquiries</Link></li>
+              <li><Link to={ROUTES.wishlist} className={linkCls}>Saved products</Link></li>
             </ul>
           </nav>
 

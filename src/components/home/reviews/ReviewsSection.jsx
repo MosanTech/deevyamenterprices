@@ -101,8 +101,8 @@ export default function ReviewsSection() {
           </span>
 
           <h2 className="mt-2 font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl">
-            <span className="italic text-[#B58A3C]">What</span>{' '}
-            Our Clients Are Saying About Us
+            <span className="italic text-[#B58A3C]">Client</span>{' '}
+            Feedback
           </h2>
 
           <div className="mx-auto mt-3 h-[2px] w-12 rounded-full bg-[#C49A43] lg:hidden" />

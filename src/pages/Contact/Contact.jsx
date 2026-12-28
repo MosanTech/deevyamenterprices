@@ -6,6 +6,7 @@ import EnquiryPlaceholder from '../../components/contact/EnquiryPlaceholder'
 import CollaborationForm from '../../components/contact/CollaborationForm'
 import BulkOrderForm from '../../components/contact/BulkOrderForm'
 import ContactDetails from '../../components/contact/ContactDetails'
+import SEO from '../../components/common/SEO'
 
 export default function ContactPage() {
   const [selected, setSelected] = useState(null)
@@ -24,17 +25,18 @@ export default function ContactPage() {
 
   return (
     <main className="bg-ivory text-bark">
+      <SEO title="Business, Bulk and Packaging Enquiries" description="Contact Divyam Enterprises for wholesale packaging supplies, bulk product enquiries and hospitality business requirements." />
       <ContactHero />
 
       <section id="enquiry-options" className="scroll-mt-24 bg-cream/60 py-14 sm:py-20 lg:py-24">
         <div className="container-x">
           <header className="max-w-2xl">
             <h2 className="font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl">
-              <span className="italic text-[#C49A43]">Tell us</span>{' '}
-              what you need
+              <span className="italic text-[#C49A43]">Let’s Build</span>{' '}
+              a Partnership
             </h2>
             <p className="mt-4 text-base leading-relaxed text-bark/75">
-              Choose the type of enquiry and fill in the form. We will get back to you on the number or email you share.
+              Share your wholesale, bulk packaging or business supply enquiry. We’ll respond using the contact details you provide.
             </p>
           </header>
 

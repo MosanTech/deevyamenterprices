@@ -35,21 +35,20 @@ export default function FeaturedProductsSection() {
           <span
             className="mb-4 inline-flex rounded-full bg-[#941B1B] px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-white sm:text-xs"
           >
-            Explore Our Range
+            Hospitality Supply Range
           </span>
 
           <h2
             className="font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl"
           >
-            <span className="italic text-[#C49A43]">Featured</span>{' '}
-            Products
+            <span className="italic text-[#C49A43]">Essentials</span>{' '}
+            for Modern Hospitality
           </h2>
 
           <p
             className="mt-4 max-w-2xl text-sm leading-relaxed text-[#70695F] sm:text-base"
           >
-            A selection from our range. Ask us about sizes,
-            quantities and availability.
+            Explore food packaging and service essentials selected for hospitality, takeaway and food service businesses. Ask us about sizes, quantities and availability.
           </p>
         </div>
 
@@ -76,7 +75,7 @@ export default function FeaturedProductsSection() {
         {/* View All */}
         <div className="mt-10 text-center sm:mt-14">
           <Button to="/products" variant="outline" arrow>
-            See All Categories
+            Explore the Full Range
           </Button>
         </div>
 

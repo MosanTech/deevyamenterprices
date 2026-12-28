@@ -18,8 +18,8 @@ const companies = [
     name: 'ADPS',
     subName: 'Packaging Co.',
     label: 'MANUFACTURING UNIT',
-    description:
-      'ADPS Packaging Co. is our manufacturing arm, specializing in high-quality paper cups, paper glasses and disposable paper products. We focus on consistent quality, hygiene and large-scale production to meet the growing demand of the food service industry.',
+      description:
+      'ADPS Packaging Co. is the manufacturing arm, producing paper cups and paper glasses for food and beverage service. Its manufacturing role complements Divyam Enterprises’ wholesale and distribution offering.',
     image: adpsFactory,
     imageAlt: 'Paper cup manufacturing machinery at ADPS Packaging Co.',
     features: [
@@ -33,8 +33,8 @@ const companies = [
     name: 'Divyam',
     subName: 'Enterprises',
     label: 'WHOLESALE & DISTRIBUTION',
-    description:
-      'Divyam Enterprises is our distribution and wholesale arm, offering a wide range of packaging and disposable products to hotels, restaurants, cafes, caterers and businesses across the region.',
+      description:
+      'Divyam Enterprises supplies food packaging, disposables and hospitality essentials to hotels, restaurants, cafes, caterers and other businesses through wholesale distribution.',
     image: divyamWarehouse,
     imageAlt: 'Divyam Enterprises wholesale packaging warehouse',
     features: [
@@ -114,7 +114,8 @@ function CompanyCard({ company, index }) {
 
 export default function CompanyOverviewSection() {
   return (
-    <section className="bg-[#F8F5ED] px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+    <section aria-label="Manufacturing Meets Distribution" className="bg-[#F8F5ED] px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+      <h2 className="sr-only">Manufacturing Meets Distribution</h2>
       <div className="mx-auto grid max-w-[1800px] grid-cols-1 items-stretch gap-5 lg:grid-cols-2 lg:gap-7">
         {companies.map((company, index) => (
           <CompanyCard

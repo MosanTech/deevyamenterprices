@@ -14,20 +14,20 @@ import wrapping from '../assets/categories/food-wrapping.webp'
 import housekeeping from '../assets/categories/housekeeping-supplies.webp'
 
 export const categories = [
-  { slug: 'paper-cups-beverage-packaging', name: 'Paper Cups & Beverage Packaging', group: 'Food & Beverage Packaging', image: cups },
+  { slug: 'paper-cups-beverage-packaging', name: 'Paper Cups & Beverage Essentials', group: 'Food & Beverage Packaging', image: cups },
   { slug: 'paper-food-containers', name: 'Paper Food Containers', group: 'Food & Beverage Packaging', image: containers },
-  { slug: 'paper-food-trays', name: 'Paper Food Trays', group: 'Food & Beverage Packaging', image: trays },
-  { slug: 'pizza-packaging', name: 'Pizza Packaging', group: 'Food & Beverage Packaging', image: pizza },
-  { slug: 'cake-pastry-boxes', name: 'Cake & Pastry Boxes', group: 'Food & Beverage Packaging', image: cake },
-  { slug: 'paper-bags', name: 'Paper Bags', group: 'Bags & Tableware', image: bags },
-  { slug: 'paper-napkins', name: 'Paper Napkins', group: 'Bags & Tableware', image: napkins },
-  { slug: 'bamboo-skewers', name: 'Bamboo Skewers', group: 'Bags & Tableware', image: skewers },
-  { slug: 'straws', name: 'Straws', group: 'Bags & Tableware', image: straws },
-  { slug: 'aluminium-packaging', name: 'Aluminium Packaging', group: 'Materials & Wraps', image: aluminium },
-  { slug: 'plastic-packaging', name: 'Plastic Packaging', group: 'Materials & Wraps', image: plastic },
-  { slug: 'food-wrapping-solutions', name: 'Food Wrapping Solutions', group: 'Materials & Wraps', image: wrapping },
-  { slug: 'garbage-bags', name: 'Garbage Bags', group: 'Supplies', image: garbage },
-  { slug: 'disposable-housekeeping-supplies', name: 'Disposable & Housekeeping Supplies', group: 'Supplies', image: housekeeping },
+  { slug: 'paper-food-trays', name: 'Food Serving Trays', group: 'Food & Beverage Packaging', image: trays },
+  { slug: 'pizza-packaging', name: 'Pizza Boxes & Packaging', group: 'Food & Beverage Packaging', image: pizza },
+  { slug: 'cake-pastry-boxes', name: 'Bakery & Patisserie Packaging', group: 'Food & Beverage Packaging', image: cake },
+  { slug: 'paper-bags', name: 'Paper Carry Bags', group: 'Bags & Tableware', image: bags },
+  { slug: 'paper-napkins', name: 'Paper Napkins & Table Essentials', group: 'Bags & Tableware', image: napkins },
+  { slug: 'bamboo-skewers', name: 'Bamboo Serving Skewers', group: 'Bags & Tableware', image: skewers },
+  { slug: 'straws', name: 'Beverage Straws', group: 'Bags & Tableware', image: straws },
+  { slug: 'aluminium-packaging', name: 'Aluminium Food Packaging', group: 'Materials & Wraps', image: aluminium },
+  { slug: 'plastic-packaging', name: 'Plastic Packaging Solutions', group: 'Materials & Wraps', image: plastic },
+  { slug: 'food-wrapping-solutions', name: 'Food Wraps & Films', group: 'Materials & Wraps', image: wrapping },
+  { slug: 'garbage-bags', name: 'Garbage & Waste Bags', group: 'Supplies', image: garbage },
+  { slug: 'disposable-housekeeping-supplies', name: 'Housekeeping & Disposable Essentials', group: 'Supplies', image: housekeeping },
 ]
 
 export const categoryGroups = ['Food & Beverage Packaging', 'Bags & Tableware', 'Materials & Wraps', 'Supplies']

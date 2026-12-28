@@ -27,7 +27,7 @@ export default function AboutHero() {
               Home
             </Link>
             <span className="text-[#D6AD62]">/</span>
-            <span className="text-white">About Us</span>
+            <span className="text-white">Manufacturing Meets Distribution</span>
           </motion.div>
 
           {/* Label */}
