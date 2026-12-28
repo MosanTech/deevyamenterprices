@@ -27,7 +27,7 @@ export default function Products() {
           <img src={productPageBanner} alt="Food packaging and disposable supplies for hospitality businesses" className="absolute inset-0 block h-full w-full object-cover" />
         <div className="absolute inset-0 flex flex-col items-center justify-center bg-forest/35 px-4 text-center">
           <h1 className="font-serif text-[1.8rem] leading-tight tracking-tight text-white drop-shadow-md sm:text-4xl lg:text-5xl">
-            <span className="italic text-[#D6AD62]">{title.split(' ')[0]}</span>{' '}
+            <span className="italic text-[#D9C89F]">{title.split(' ')[0]}</span>{' '}
             {title.split(' ').slice(1).join(' ')}
           </h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-white drop-shadow sm:text-lg">{intro}</p>

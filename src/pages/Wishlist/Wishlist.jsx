@@ -9,8 +9,8 @@ export default function Wishlist() {
   return (
     <>
       <section className="container-x section-y">
-        <h1 className="mb-5 font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl">
-          <span className="italic text-[#C49A43]">My</span>{' '}
+        <h1 className="mb-5 font-serif text-[1.8rem] leading-tight tracking-tight text-[#182D28] sm:text-4xl lg:text-5xl">
+          <span className="italic text-[#826638]">My</span>{' '}
           Wishlist
         </h1>
         <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
@@ -18,7 +18,7 @@ export default function Wishlist() {
             {count} {count === 1 ? 'product' : 'products'} saved
           </p>
           {count > 0 && (
-            <Link to="/products" className="text-sm font-medium text-[#800000] underline decoration-gold underline-offset-4">
+            <Link to="/products" className="text-sm font-medium text-[#174638] underline decoration-gold underline-offset-4">
               Continue browsing
             </Link>
           )}

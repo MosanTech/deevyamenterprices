@@ -28,7 +28,7 @@
 //   const reduce = useReducedMotion()
 //   const row = [...ANNOUNCEMENTS, ...ANNOUNCEMENTS]
 //   return (
-//     <div className="overflow-hidden bg-[#800000] text-ivory" role="region" aria-label="Announcements">
+//     <div className="overflow-hidden bg-[#174638] text-ivory" role="region" aria-label="Announcements">
 //       <div className="flex h-9 items-center">
 //         {reduce ? (
 //           <p className="container-x w-full truncate text-center text-[13px] font-medium">{ANNOUNCEMENTS[0]}</p>
@@ -97,11 +97,11 @@
 //         onChange={(e) => setQ(e.target.value)}
 //         autoFocus={autoFocus}
 //         placeholder="Search paper cups, bags, containers..."
-//         className="h-11 w-full rounded-full border border-sand bg-cream pl-11 pr-24 text-sm text-bark outline-none transition focus:border-[#800000] focus:bg-ivory focus:ring-2 focus:ring-[#800000]/15"
+//         className="h-11 w-full rounded-full border border-sand bg-cream pl-11 pr-24 text-sm text-bark outline-none transition focus:border-[#174638] focus:bg-ivory focus:ring-2 focus:ring-[#174638]/15"
 //       />
 //       <button
 //         type="submit"
-//         className="absolute right-1.5 top-1/2 h-8 -translate-y-1/2 rounded-full bg-[#800000] px-4 text-xs font-medium text-ivory transition-colors hover:bg-[#660000] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#800000]"
+//         className="absolute right-1.5 top-1/2 h-8 -translate-y-1/2 rounded-full bg-[#174638] px-4 text-xs font-medium text-ivory transition-colors hover:bg-[#12382E] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#174638]"
 //       >
 //         Search
 //       </button>
@@ -116,7 +116,7 @@
 //     <Link
 //       to={ROUTES.wishlist}
 //       aria-label={count ? `Liked products, ${count} saved` : 'Liked products'}
-//       className={`relative flex h-11 w-11 items-center justify-center rounded-full text-[#800000] transition-colors hover:bg-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#800000] ${className}`}
+//       className={`relative flex h-11 w-11 items-center justify-center rounded-full text-[#174638] transition-colors hover:bg-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#174638] ${className}`}
 //     >
 //       <Heart size={22} strokeWidth={1.8} className={count ? 'fill-gold/30' : ''} />
 //       <AnimatePresence>
@@ -149,15 +149,15 @@
 //         aria-haspopup="true"
 //         aria-expanded={open}
 //         aria-controls={panelId}
-//         className={`group relative inline-flex items-center gap-1 py-3 text-[15px] font-medium transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#800000] ${
-//           open ? 'text-[#800000]' : 'text-bark hover:text-[#800000]'
+//         className={`group relative inline-flex items-center gap-1 py-3 text-[15px] font-medium transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#174638] ${
+//           open ? 'text-[#174638]' : 'text-bark hover:text-[#174638]'
 //         }`}
 //       >
 //         {group}
 //         <ChevronDown size={15} className={`transition-transform duration-300 ${open ? 'rotate-180' : ''}`} />
 //         <span
 //           aria-hidden="true"
-//           className={`absolute inset-x-0 bottom-1.5 h-px origin-left bg-[#800000] transition-transform duration-300 ${open ? 'scale-x-100' : 'scale-x-0'}`}
+//           className={`absolute inset-x-0 bottom-1.5 h-px origin-left bg-[#174638] transition-transform duration-300 ${open ? 'scale-x-100' : 'scale-x-0'}`}
 //         />
 //       </button>
 
@@ -180,7 +180,7 @@
 //                       className="group/item flex items-center gap-3 rounded-xl p-2 transition-colors hover:bg-cream focus-visible:bg-cream focus-visible:outline-none"
 //                     >
 //                       <img src={c.image} alt="" loading="lazy" className="h-11 w-11 shrink-0 rounded-lg object-cover" />
-//                       <span className="text-sm leading-snug text-bark transition-colors group-hover/item:text-[#800000]">{c.name}</span>
+//                       <span className="text-sm leading-snug text-bark transition-colors group-hover/item:text-[#174638]">{c.name}</span>
 //                     </Link>
 //                   </li>
 //                 ))}
@@ -189,7 +189,7 @@
 //                 <Link
 //                   to={ROUTES.products}
 //                   onClick={onClose}
-//                   className="text-sm font-medium text-[#800000] underline-offset-4 hover:underline"
+//                   className="text-sm font-medium text-[#174638] underline-offset-4 hover:underline"
 //                 >
 //                   View all products
 //                 </Link>
@@ -208,7 +208,7 @@
 //   const { count } = useWishlist()
 
 //   const rowCls = ({ isActive }) =>
-//     `block rounded-lg px-3 py-3 font-serif text-lg ${isActive ? 'bg-cream text-[#800000]' : 'text-[#800000]'}`
+//     `block rounded-lg px-3 py-3 font-serif text-lg ${isActive ? 'bg-cream text-[#174638]' : 'text-[#174638]'}`
 
 //   return (
 //     <AnimatePresence>
@@ -238,7 +238,7 @@
 //                 type="button"
 //                 onClick={onClose}
 //                 aria-label="Close menu"
-//                 className="flex h-10 w-10 items-center justify-center rounded-full border border-sand text-[#800000]"
+//                 className="flex h-10 w-10 items-center justify-center rounded-full border border-sand text-[#174638]"
 //               >
 //                 <X size={20} />
 //               </button>
@@ -263,7 +263,7 @@
 //                         type="button"
 //                         onClick={() => setOpenGroup(isOpen ? null : group)}
 //                         aria-expanded={isOpen}
-//                         className="flex w-full items-center justify-between rounded-lg px-3 py-3 text-left font-serif text-lg text-[#800000]"
+//                         className="flex w-full items-center justify-between rounded-lg px-3 py-3 text-left font-serif text-lg text-[#174638]"
 //                       >
 //                         {group}
 //                         <ChevronDown size={20} className={`shrink-0 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`} />
@@ -316,7 +316,7 @@
 //               <Link
 //                 to={ROUTES.enquiry}
 //                 onClick={onClose}
-//                 className="block rounded-full bg-[#800000] px-6 py-3.5 text-center text-sm font-medium text-ivory transition-colors hover:bg-[#660000]"
+//                 className="block rounded-full bg-[#174638] px-6 py-3.5 text-center text-sm font-medium text-ivory transition-colors hover:bg-[#12382E]"
 //               >
 //                 Customize your order
 //               </Link>
@@ -388,8 +388,8 @@
 //   }
 
 //   const linkCls = ({ isActive }) =>
-//     `relative py-3 text-[15px] font-medium transition-colors duration-300 after:absolute after:inset-x-0 after:bottom-1.5 after:h-px after:origin-left after:bg-[#800000] after:transition-transform after:duration-300 ${
-//       isActive ? 'text-[#800000] after:scale-x-100' : 'text-bark hover:text-[#800000] after:scale-x-0 hover:after:scale-x-100'
+//     `relative py-3 text-[15px] font-medium transition-colors duration-300 after:absolute after:inset-x-0 after:bottom-1.5 after:h-px after:origin-left after:bg-[#174638] after:transition-transform after:duration-300 ${
+//       isActive ? 'text-[#174638] after:scale-x-100' : 'text-bark hover:text-[#174638] after:scale-x-0 hover:after:scale-x-100'
 //     }`
 
 //   return (
@@ -405,7 +405,7 @@
 //             onClick={() => setMobileOpen(true)}
 //             aria-label="Open menu"
 //             aria-expanded={mobileOpen}
-//             className="-ml-2 flex h-11 w-11 items-center justify-center rounded-full text-[#800000] transition-colors hover:bg-cream lg:hidden"
+//             className="-ml-2 flex h-11 w-11 items-center justify-center rounded-full text-[#174638] transition-colors hover:bg-cream lg:hidden"
 //           >
 //             <Menu size={24} />
 //           </button>
@@ -425,14 +425,14 @@
 //               onClick={() => setMobileSearch((v) => !v)}
 //               aria-label={mobileSearch ? 'Close search' : 'Open search'}
 //               aria-expanded={mobileSearch}
-//               className="flex h-11 w-11 items-center justify-center rounded-full text-[#800000] transition-colors hover:bg-cream lg:hidden"
+//               className="flex h-11 w-11 items-center justify-center rounded-full text-[#174638] transition-colors hover:bg-cream lg:hidden"
 //             >
 //               {mobileSearch ? <X size={22} /> : <Search size={22} strokeWidth={1.8} />}
 //             </button>
 //             <LikeButton />
 //             <Link
 //               to={ROUTES.enquiry}
-//               className="ml-2 hidden rounded-full bg-[#800000] px-5 py-2.5 text-sm font-medium text-ivory transition-colors hover:bg-[#660000] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#800000] xl:inline-block"
+//               className="ml-2 hidden rounded-full bg-[#174638] px-5 py-2.5 text-sm font-medium text-ivory transition-colors hover:bg-[#12382E] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#174638] xl:inline-block"
 //             >
 //               Order Enquiry
 //             </Link>
@@ -527,7 +527,7 @@ function AnnouncementBar() {
   const reduce = useReducedMotion()
   const row = [...ANNOUNCEMENTS, ...ANNOUNCEMENTS]
   return (
-    <div className="overflow-hidden bg-[#800000] text-ivory" role="region" aria-label="Announcements">
+    <div className="overflow-hidden bg-[#174638] text-ivory" role="region" aria-label="Announcements">
       <div className="flex h-9 items-center">
         {reduce ? (
           <p className="container-x w-full truncate text-center text-[13px] font-medium">{ANNOUNCEMENTS[0]}</p>
@@ -595,11 +595,11 @@ function SearchBar({ className = '', autoFocus = false, onDone }) {
         onChange={(e) => setQ(e.target.value)}
         autoFocus={autoFocus}
         placeholder="Search paper cups, bags, containers..."
-        className="h-11 w-full rounded-full border border-sand bg-cream pl-11 pr-24 text-sm text-bark outline-none transition focus:border-[#800000] focus:bg-ivory focus:ring-2 focus:ring-[#800000]/15"
+        className="h-11 w-full rounded-full border border-sand bg-cream pl-11 pr-24 text-sm text-bark outline-none transition focus:border-[#174638] focus:bg-ivory focus:ring-2 focus:ring-[#174638]/15"
       />
       <button
         type="submit"
-        className="absolute right-1.5 top-1/2 h-8 -translate-y-1/2 rounded-full bg-[#800000] px-4 text-xs font-medium text-ivory transition-colors hover:bg-[#660000] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#800000]"
+        className="absolute right-1.5 top-1/2 h-8 -translate-y-1/2 rounded-full bg-[#174638] px-4 text-xs font-medium text-ivory transition-colors hover:bg-[#12382E] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#174638]"
       >
         Search
       </button>
@@ -614,7 +614,7 @@ function LikeButton({ className = '' }) {
     <Link
       to={ROUTES.wishlist}
       aria-label={count ? `Liked products, ${count} saved` : 'Liked products'}
-      className={`relative flex h-11 w-11 items-center justify-center rounded-full text-[#800000] transition-colors hover:bg-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#800000] ${className}`}
+      className={`relative flex h-11 w-11 items-center justify-center rounded-full text-[#174638] transition-colors hover:bg-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#174638] ${className}`}
     >
       <Heart size={22} strokeWidth={1.8} className={count ? 'fill-gold/30' : ''} />
       <AnimatePresence>
@@ -648,7 +648,7 @@ function CategoryDropdown({ group, open, onOpen, onClose, onToggle, align }) {
         aria-expanded={open}
         aria-controls={panelId}
         className={`group relative inline-flex items-center gap-1 py-3 text-[15px] font-medium transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest ${
-          open ? 'text-[#800000]' : 'text-bark hover:text-[#800000]'
+          open ? 'text-[#174638]' : 'text-bark hover:text-[#174638]'
         }`}
       >
         {group}
@@ -668,7 +668,7 @@ function CategoryDropdown({ group, open, onOpen, onClose, onToggle, align }) {
             exit={{ opacity: 0, y: 6, transition: { duration: 0.14 } }}
             className={`absolute top-full z-50 w-[19rem] pt-0.5 ${align === 'right' ? 'right-0' : 'left-0'}`}
           >
-            <div className="rounded-2xl border border-sand/80 bg-ivory p-3 shadow-lift">
+            <div className="rounded-2xl border border-sand/80 bg-white p-3 shadow-lift">
               <ul>
                 {items.map((c) => (
                   <li key={c.slug}>
@@ -678,7 +678,7 @@ function CategoryDropdown({ group, open, onOpen, onClose, onToggle, align }) {
                       className="group/item flex items-center gap-3 rounded-xl p-2 transition-colors hover:bg-cream focus-visible:bg-cream focus-visible:outline-none"
                     >
                       <img src={c.image} alt="" loading="lazy" className="h-11 w-11 shrink-0 rounded-lg object-cover" />
-                      <span className="text-sm leading-snug text-bark transition-colors group-hover/item:text-[#800000]">{c.name}</span>
+                      <span className="text-sm leading-snug text-bark transition-colors group-hover/item:text-[#174638]">{c.name}</span>
                     </Link>
                   </li>
                 ))}
@@ -687,7 +687,7 @@ function CategoryDropdown({ group, open, onOpen, onClose, onToggle, align }) {
                 <Link
                   to={ROUTES.products}
                   onClick={onClose}
-                  className="text-sm font-medium text-[#800000] underline-offset-4 hover:underline"
+                  className="text-sm font-medium text-[#174638] underline-offset-4 hover:underline"
                 >
                   View all products
                 </Link>
@@ -706,7 +706,7 @@ function MobileDrawer({ open, onClose }) {
   const { count } = useWishlist()
 
   const rowCls = ({ isActive }) =>
-    `block rounded-lg px-3 py-3 font-serif text-lg ${isActive ? 'bg-cream text-[#800000]' : 'text-[#800000]'}`
+    `block rounded-lg px-3 py-3 font-serif text-lg ${isActive ? 'bg-cream text-[#174638]' : 'text-[#174638]'}`
 
   return (
     <AnimatePresence>
@@ -728,7 +728,7 @@ function MobileDrawer({ open, onClose }) {
             initial={{ x: '-100%' }}
             animate={{ x: 0, transition: { duration: 0.35, ease } }}
             exit={{ x: '-100%', transition: { duration: 0.25 } }}
-            className="fixed inset-y-0 left-0 z-[70] flex w-[88%] max-w-sm flex-col bg-ivory shadow-lift lg:hidden"
+            className="fixed inset-y-0 left-0 z-[70] flex w-[88%] max-w-sm flex-col bg-white shadow-lift lg:hidden"
           >
             <div className="flex items-center justify-between border-b border-sand px-4 py-3">
               <Logos compact />
@@ -736,7 +736,7 @@ function MobileDrawer({ open, onClose }) {
                 type="button"
                 onClick={onClose}
                 aria-label="Close menu"
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-sand text-[#800000]"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-sand text-[#174638]"
               >
                 <X size={20} />
               </button>
@@ -761,7 +761,7 @@ function MobileDrawer({ open, onClose }) {
                         type="button"
                         onClick={() => setOpenGroup(isOpen ? null : group)}
                         aria-expanded={isOpen}
-                        className="flex w-full items-center justify-between rounded-lg px-3 py-3 text-left font-serif text-lg text-[#800000]"
+                        className="flex w-full items-center justify-between rounded-lg px-3 py-3 text-left font-serif text-lg text-[#174638]"
                       >
                         {group}
                         <ChevronDown size={20} className={`shrink-0 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`} />
@@ -814,7 +814,7 @@ function MobileDrawer({ open, onClose }) {
               <Link
                 to={ROUTES.customize}
                 onClick={onClose}
-                className="block rounded-full bg-[#800000] px-6 py-3.5 text-center text-sm font-medium text-ivory transition-colors hover:bg-[#660000]"
+                className="block rounded-full bg-[#174638] px-6 py-3.5 text-center text-sm font-medium text-ivory transition-colors hover:bg-[#12382E]"
               >
                 Customize Order
               </Link>
@@ -893,14 +893,14 @@ export default function Navbar() {
 
   const linkCls = ({ isActive }) =>
     `relative py-3 text-[15px] font-medium transition-colors duration-300 after:absolute after:inset-x-0 after:bottom-1.5 after:h-px after:origin-left after:bg-gold after:transition-transform after:duration-300 ${
-      isActive ? 'text-[#800000] after:scale-x-100' : 'text-bark hover:text-[#800000] after:scale-x-0 hover:after:scale-x-100'
+      isActive ? 'text-[#174638] after:scale-x-100' : 'text-bark hover:text-[#174638] after:scale-x-0 hover:after:scale-x-100'
     }`
 
   return (
     <>
       <AnnouncementBar />
 
-      <header className={`sticky top-0 z-50 w-full bg-ivory transition-shadow duration-300 ${scrolled ? 'shadow-soft' : ''}`}>
+      <header className={`sticky top-0 z-50 w-full bg-white transition-shadow duration-300 ${scrolled ? 'shadow-soft' : ''}`}>
         {/* Main row */}
         <div className={`container-x flex items-center gap-4 transition-all duration-500 lg:gap-8 ${scrolled ? 'h-16' : 'h-[4.5rem] lg:h-20'}`}>
           {/* Mobile: menu button */}
@@ -909,7 +909,7 @@ export default function Navbar() {
             onClick={() => setMobileOpen(true)}
             aria-label="Open menu"
             aria-expanded={mobileOpen}
-            className="-ml-2 flex h-11 w-11 items-center justify-center rounded-full text-[#800000] transition-colors hover:bg-cream lg:hidden"
+            className="-ml-2 flex h-11 w-11 items-center justify-center rounded-full text-[#174638] transition-colors hover:bg-cream lg:hidden"
           >
             <Menu size={24} />
           </button>
@@ -929,14 +929,14 @@ export default function Navbar() {
               onClick={() => setMobileSearch((v) => !v)}
               aria-label={mobileSearch ? 'Close search' : 'Open search'}
               aria-expanded={mobileSearch}
-              className="flex h-11 w-11 items-center justify-center rounded-full text-[#800000] transition-colors hover:bg-cream lg:hidden"
+              className="flex h-11 w-11 items-center justify-center rounded-full text-[#174638] transition-colors hover:bg-cream lg:hidden"
             >
               {mobileSearch ? <X size={22} /> : <Search size={22} strokeWidth={1.8} />}
             </button>
             <LikeButton />
             <Link
               to={ROUTES.customize}
-              className="ml-2 hidden whitespace-nowrap rounded-full bg-[#800000] px-5 py-2.5 text-sm font-medium text-ivory transition-colors hover:bg-[#660000] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#800000] xl:inline-block"
+              className="ml-2 hidden whitespace-nowrap rounded-full bg-[#174638] px-5 py-2.5 text-sm font-medium text-ivory transition-colors hover:bg-[#12382E] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#174638] xl:inline-block"
             >
               Bulk Enquiry
             </Link>

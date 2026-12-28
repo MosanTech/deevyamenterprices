@@ -37,7 +37,7 @@ const milestones = [
 
 export default function JourneySection() {
   return (
-    <section className="overflow-hidden bg-[#FBF5EB] px-4 py-10 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
+    <section className="overflow-hidden bg-[#FAF8F3] px-4 py-10 sm:px-8 sm:py-16 lg:px-12 lg:py-20">
       <div className="mx-auto grid max-w-[1800px] items-center gap-8 sm:gap-12 lg:grid-cols-[0.85fr_1.65fr] lg:gap-14">
 
         {/* LEFT CONTENT */}
@@ -48,26 +48,26 @@ export default function JourneySection() {
           transition={{ duration: 0.7 }}
         >
           <h2
-            className="font-serif text-[1.8rem] font-normal leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl"
+            className="font-serif text-[1.8rem] font-normal leading-tight tracking-tight text-[#182D28] sm:text-4xl lg:text-5xl"
             style={{ fontFamily: 'Georgia, "Times New Roman", serif' }}
           >
-            <span className="italic text-[#C49A43]">Our</span>{' '}
+            <span className="italic text-[#826638]">Our</span>{' '}
             Business Journey
           </h2>
 
-          <p className="mt-4 max-w-md text-sm leading-7 text-[#29231E] sm:mt-5 sm:text-base sm:leading-8">
+          <p className="mt-4 max-w-md text-sm leading-7 text-bark sm:mt-5 sm:text-base sm:leading-8">
             Our work brings paper cup manufacturing together with wholesale distribution of packaging and hospitality essentials for business buyers.
           </p>
 
           {/* Decorative Divider */}
           <div className="mt-6 flex max-w-[240px] items-center gap-3 sm:mt-7">
-            <span className="h-px flex-1 bg-[#B58A3C]" />
+            <span className="h-px flex-1 bg-[#826638]" />
             <Leaf
               size={23}
               strokeWidth={1.5}
-              className="fill-[#641A25] text-[#641A25]"
+              className="fill-[#174638] text-[#174638]"
             />
-            <span className="h-px flex-1 bg-[#B58A3C]" />
+            <span className="h-px flex-1 bg-[#826638]" />
           </div>
         </motion.div>
 
@@ -75,7 +75,7 @@ export default function JourneySection() {
         <div className="relative">
 
           {/* Desktop connecting dotted line */}
-          <div className="absolute left-[12.5%] right-[12.5%] top-[32px] hidden border-t border-dotted border-[#B58A3C] md:block" />
+          <div className="absolute left-[12.5%] right-[12.5%] top-[32px] hidden border-t border-dotted border-[#826638] md:block" />
 
           <div className="grid grid-cols-2 gap-x-3 gap-y-6 sm:gap-x-5 md:grid-cols-4 md:gap-3">
             {milestones.map((item, index) => {
@@ -94,21 +94,21 @@ export default function JourneySection() {
                   className="relative z-10 flex min-w-0 items-center gap-2.5 sm:gap-3 md:flex-col md:gap-0 md:text-center"
                 >
                   {/* Icon circle */}
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#58121F] text-[#D8AD57] shadow-[0_4px_12px_rgba(64,15,25,0.15)] transition-transform duration-300 hover:scale-110 sm:h-14 sm:w-14 md:h-16 md:w-16">
+                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-forest text-gold-light shadow-soft transition-transform duration-300 hover:scale-110 sm:h-14 sm:w-14 md:h-16 md:w-16">
                     <Icon size={22} strokeWidth={1.7} className="sm:h-[25px] sm:w-[25px]" />
                   </div>
 
                   {/* Text */}
                   <div className="min-w-0 md:mt-4">
-                    <h3 className="font-sans text-[13px] font-semibold leading-5 text-[#241D18] sm:text-base md:text-lg">
+                    <h3 className="font-sans text-[13px] font-semibold leading-5 text-[#182D28] sm:text-base md:text-lg">
                       {item.title}
                     </h3>
 
-                    <p className="text-[12px] leading-[1.45rem] text-[#241D18] sm:text-sm md:text-base">
+                    <p className="text-[12px] leading-[1.45rem] text-[#182D28] sm:text-sm md:text-base">
                       {item.description}
                     </p>
 
-                    <p className="text-[12px] leading-[1.45rem] text-[#241D18] sm:text-sm md:text-base">
+                    <p className="text-[12px] leading-[1.45rem] text-[#182D28] sm:text-sm md:text-base">
                       {item.detail}
                     </p>
                   </div>

@@ -35,8 +35,8 @@ export default function EnquirySelector({ selected, onSelect }) {
               key={type.id}
               className={`relative flex cursor-pointer items-start gap-4 rounded-2xl border p-4 transition-colors has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-gold sm:p-5 ${
                 checked
-                  ? 'border-[#800000] bg-[#800000] text-ivory shadow-lift'
-                  : 'border-sand bg-ivory text-bark hover:border-[#800000]'
+                  ? 'border-[#174638] bg-[#174638] text-ivory shadow-lift'
+                  : 'border-sand bg-ivory text-bark hover:border-[#174638]'
               }`}
             >
               <input
@@ -50,13 +50,13 @@ export default function EnquirySelector({ selected, onSelect }) {
               <span
                 aria-hidden="true"
                 className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full ${
-                  checked ? 'bg-ivory/12 text-gold-light' : 'bg-cream text-[#800000]'
+                  checked ? 'bg-ivory/12 text-gold-light' : 'bg-cream text-[#174638]'
                 }`}
               >
                 <Icon size={22} strokeWidth={1.6} />
               </span>
               <span className="min-w-0 flex-1">
-                <span className={`block font-serif text-xl leading-snug ${checked ? 'text-ivory' : 'text-[#800000]'}`}>
+                <span className={`block font-serif text-xl leading-snug ${checked ? 'text-ivory' : 'text-[#174638]'}`}>
                   {type.title}
                 </span>
                 <span className={`mt-0.5 block text-sm ${checked ? 'text-gold-light' : 'text-gold-deep'}`}>

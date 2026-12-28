@@ -31,8 +31,8 @@ export default function ContactPage() {
       <section id="enquiry-options" className="scroll-mt-24 bg-cream/60 py-14 sm:py-20 lg:py-24">
         <div className="container-x">
           <header className="max-w-2xl">
-            <h2 className="font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl">
-              <span className="italic text-[#C49A43]">Let’s Build</span>{' '}
+            <h2 className="font-serif text-[1.8rem] leading-tight tracking-tight text-[#182D28] sm:text-4xl lg:text-5xl">
+              <span className="italic text-[#826638]">Let’s Build</span>{' '}
               a Partnership
             </h2>
             <p className="mt-4 text-base leading-relaxed text-bark/75">
@@ -63,7 +63,7 @@ export default function ContactPage() {
                       <button
                         type="button"
                         onClick={() => setSelected(null)}
-                        className="shrink-0 rounded-full border border-sand px-4 py-2 text-sm text-bark transition-colors hover:border-[#800000] hover:text-[#800000]"
+                        className="shrink-0 rounded-full border border-sand px-4 py-2 text-sm text-bark transition-colors hover:border-[#174638] hover:text-[#174638]"
                       >
                         Change enquiry
                       </button>

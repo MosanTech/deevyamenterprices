@@ -27,7 +27,7 @@ function ReviewCard({ review }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
       transition={{ duration: 0.35 }}
-      className="flex min-w-0 flex-col rounded-xl border border-[#E8DFD2] bg-[#FBFAF9] p-3 shadow-[0_3px_12px_rgba(48,26,18,0.035)] transition-all duration-300 hover:border-[#C49A43]/60 hover:shadow-md sm:p-4 lg:min-h-[235px] lg:rounded-[14px] lg:border-0 lg:bg-[#F7F6F8] lg:p-6 lg:shadow-none lg:hover:border-0 lg:hover:shadow-none"
+      className="flex min-w-0 flex-col rounded-xl border border-[#D8CDB8] bg-[#FFFFFF] p-3 shadow-[0_3px_12px_rgba(48,26,18,0.035)] transition-all duration-300 hover:border-[#826638]/60 hover:shadow-md sm:p-4 lg:min-h-[235px] lg:rounded-[14px] lg:border-0 lg:bg-[#FFFFFF] lg:p-6 lg:shadow-none lg:hover:border-0 lg:hover:shadow-none"
     >
       {/* Customer */}
       <div className="flex min-w-0 items-center gap-2">
@@ -39,13 +39,13 @@ function ReviewCard({ review }) {
             className="h-8 w-8 shrink-0 rounded-full object-cover sm:h-9 sm:w-9"
           />
         ) : (
-          <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#941B1B] text-xs font-semibold text-white sm:h-9 sm:w-9">
+          <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-[#174638] text-xs font-semibold text-white sm:h-9 sm:w-9">
             {review.initial}
           </div>
         )}
 
         <div className="min-w-0 flex-1">
-          <h3 className="truncate text-[11px] font-semibold text-[#301A12] sm:text-sm lg:text-base">
+          <h3 className="truncate text-[11px] font-semibold text-[#182D28] sm:text-sm lg:text-base">
             {review.name}
           </h3>
           <p className="mt-0.5 truncate text-[9px] text-[#94877A] sm:text-[11px] lg:text-sm">
@@ -62,8 +62,8 @@ function ReviewCard({ review }) {
           <Star
             key={i}
             className="h-[13px] w-[13px] lg:h-[18px] lg:w-[18px]"
-            fill={i < review.rating ? '#F4B323' : 'none'}
-            stroke="#F4B323"
+            fill={i < review.rating ? '#C4A36A' : 'none'}
+            stroke="#C4A36A"
             strokeWidth={1.5}
           />
         ))}
@@ -89,40 +89,40 @@ export default function ReviewsSection() {
 
   return (
     <section
-      className="bg-[#F8F6EF] px-3 py-10 sm:px-5 sm:py-14 lg:px-8 lg:py-16"
+      className="bg-[#FAF8F3] px-3 py-10 sm:px-5 sm:py-14 lg:px-8 lg:py-16"
       aria-label="Customer reviews"
     >
       <div className="mx-auto max-w-[1500px]">
 
         {/* Heading */}
       <div className="mb-5 text-center sm:mb-8 lg:mb-10">
-          <span className="text-[9px] font-semibold uppercase tracking-[0.2em] text-[#941B1B] sm:text-xs lg:hidden">
+          <span className="text-[9px] font-semibold uppercase tracking-[0.2em] text-[#174638] sm:text-xs lg:hidden">
             Customer Testimonials
           </span>
 
-          <h2 className="mt-2 font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl">
-            <span className="italic text-[#B58A3C]">Client</span>{' '}
+          <h2 className="mt-2 font-serif text-[1.8rem] leading-tight tracking-tight text-[#182D28] sm:text-4xl lg:text-5xl">
+            <span className="italic text-[#826638]">Client</span>{' '}
             Feedback
           </h2>
 
-          <div className="mx-auto mt-3 h-[2px] w-12 rounded-full bg-[#C49A43] lg:hidden" />
+          <div className="mx-auto mt-3 h-[2px] w-12 rounded-full bg-[#826638] lg:hidden" />
         </div>
 
         {/* Google Rating Header */}
-        <div className="mb-3 flex items-center justify-between gap-3 rounded-xl border border-[#E8DFD2] bg-white p-3 shadow-sm sm:mb-4 sm:px-5 sm:py-4 lg:mb-4 lg:grid lg:min-h-[116px] lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center lg:gap-5 lg:rounded-[14px] lg:border-0 lg:bg-[#F7F6F8] lg:px-7 lg:py-4 lg:shadow-none">
+        <div className="mb-3 flex items-center justify-between gap-3 rounded-xl border border-[#D8CDB8] bg-white p-3 shadow-sm sm:mb-4 sm:px-5 sm:py-4 lg:mb-4 lg:grid lg:min-h-[116px] lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center lg:gap-5 lg:rounded-[14px] lg:border-0 lg:bg-[#FFFFFF] lg:px-7 lg:py-4 lg:shadow-none">
 
           <div className="flex min-w-0 items-center gap-2.5 sm:gap-4 lg:contents">
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#F8F6EF] sm:h-12 sm:w-12 lg:hidden">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#FAF8F3] sm:h-12 sm:w-12 lg:hidden">
               <GoogleIcon />
             </div>
 
             <div className="min-w-0 lg:px-2">
-              <h3 className="truncate text-xs font-semibold text-[#301A12] sm:text-base lg:overflow-visible lg:text-clip lg:whitespace-normal lg:text-center lg:text-[18px] lg:font-normal lg:leading-snug">
+              <h3 className="truncate text-xs font-semibold text-[#182D28] sm:text-base lg:overflow-visible lg:text-clip lg:whitespace-normal lg:text-center lg:text-[18px] lg:font-normal lg:leading-snug">
                 {googleReviewSummary.businessName}
               </h3>
 
-              <p className="mt-0.5 text-[9px] text-[#82776C] sm:text-xs lg:text-center lg:text-[14px]">
-                <span className="font-semibold text-[#222] lg:text-[22px]">{googleReviewSummary.rating.toFixed(1)}</span> <span className="text-[#FFAD1F] lg:text-xl">★★★★★</span><br className="hidden lg:block" />{googleReviewSummary.count} reviews on <span className="font-semibold text-[#4285F4]">Google</span>
+              <p className="mt-0.5 text-[9px] text-bark-soft sm:text-xs lg:text-center lg:text-[14px]">
+                <span className="font-semibold text-heading lg:text-[22px]">{googleReviewSummary.rating.toFixed(1)}</span> <span className="text-gold-deep lg:text-xl">★★★★★</span><br className="hidden lg:block" />{googleReviewSummary.count} reviews on <span className="font-semibold text-[#4285F4]">Google</span>
               </p>
             </div>
           </div>
@@ -131,7 +131,7 @@ export default function ReviewsSection() {
             href={GOOGLE_REVIEW_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-[#941B1B] px-3 py-2 text-[10px] font-semibold text-white transition-colors hover:bg-[#650000] sm:px-5 sm:py-2.5 sm:text-xs lg:rounded-md lg:bg-[#222] lg:px-5 lg:py-4 lg:text-base lg:hover:bg-black"
+            className="inline-flex shrink-0 items-center gap-1.5 rounded-lg bg-[#174638] px-3 py-2 text-[10px] font-semibold text-white transition-colors hover:bg-[#12382E] sm:px-5 sm:py-2.5 sm:text-xs lg:rounded-md lg:bg-[#222] lg:px-5 lg:py-4 lg:text-base lg:hover:bg-black"
           >
             Write Review
             <ExternalLink size={12} />
@@ -154,7 +154,7 @@ export default function ReviewsSection() {
               type="button"
               aria-expanded={showAllReviews}
               onClick={() => setShowAllReviews((current) => !current)}
-              className="rounded-full border border-[#C49A43] px-5 py-2 text-sm font-semibold text-[#49352A] transition-colors hover:bg-[#C49A43] hover:text-white"
+              className="rounded-full border border-[#826638] px-5 py-2 text-sm font-semibold text-[#53655F] transition-colors hover:bg-[#826638] hover:text-white"
             >
               {showAllReviews ? 'Show less' : `View more reviews (${googleReviews.length - 6})`}
             </button>
@@ -167,7 +167,7 @@ export default function ReviewsSection() {
             href={GOOGLE_REVIEW_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-[11px] font-medium text-[#49352A] transition-colors hover:text-[#941B1B] sm:text-sm"
+            className="inline-flex items-center gap-2 text-[11px] font-medium text-[#53655F] transition-colors hover:text-[#174638] sm:text-sm"
           >
             <GoogleIcon />
             Show All Reviews

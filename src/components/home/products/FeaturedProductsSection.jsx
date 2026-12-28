@@ -25,7 +25,7 @@ const products = [
 export default function FeaturedProductsSection() {
   return (
     <section
-      className="bg-[#F8F6EF] px-3 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20"
+      className="bg-[#FAF8F3] px-3 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20"
       aria-label="Featured products"
     >
       <div className="mx-auto max-w-[1500px]">
@@ -33,20 +33,20 @@ export default function FeaturedProductsSection() {
         {/* Section Heading */}
         <div className="mb-8 sm:mb-10 lg:mb-12">
           <span
-            className="mb-4 inline-flex rounded-full bg-[#941B1B] px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-white sm:text-xs"
+            className="mb-4 inline-flex rounded-full bg-[#174638] px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-white sm:text-xs"
           >
             Hospitality Supply Range
           </span>
 
           <h2
-            className="font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl"
+            className="font-serif text-[1.8rem] leading-tight tracking-tight text-[#182D28] sm:text-4xl lg:text-5xl"
           >
-            <span className="italic text-[#C49A43]">Essentials</span>{' '}
+            <span className="italic text-[#826638]">Essentials</span>{' '}
             for Modern Hospitality
           </h2>
 
           <p
-            className="mt-4 max-w-2xl text-sm leading-relaxed text-[#70695F] sm:text-base"
+            className="mt-4 max-w-2xl text-sm leading-relaxed text-bark-soft sm:text-base"
           >
             Explore food packaging and service essentials selected for hospitality, takeaway and food service businesses. Ask us about sizes, quantities and availability.
           </p>

@@ -9,7 +9,7 @@ export default function AboutHero() {
   return (
     <section className="w-full px-2 pb-4 pt-2 sm:px-3 lg:px-4">
       <div
-        className="relative flex min-h-[430px] w-full items-center overflow-hidden rounded-xl bg-[#17100D] bg-cover bg-center sm:min-h-[500px] sm:rounded-2xl lg:aspect-[2/1] lg:min-h-0 lg:rounded-2xl"
+        className="relative flex min-h-[430px] w-full items-center overflow-hidden rounded-xl bg-forest-deep bg-cover bg-center sm:min-h-[500px] sm:rounded-2xl lg:aspect-[2/1] lg:min-h-0 lg:rounded-2xl"
         style={{
           backgroundImage: `linear-gradient(90deg, rgba(15, 9, 7, 0.88) 0%, rgba(15, 9, 7, 0.65) 42%, rgba(15, 9, 7, 0.05) 100%), url(${aboutHeroBg})`,
         }}
@@ -23,10 +23,10 @@ export default function AboutHero() {
             transition={{ duration: 0.6 }}
             className="mb-8 flex items-center gap-3 text-sm text-white/75"
           >
-            <Link to="/" className="transition-colors hover:text-[#D6AD62]">
+            <Link to="/" className="transition-colors hover:text-[#D9C89F]">
               Home
             </Link>
-            <span className="text-[#D6AD62]">/</span>
+            <span className="text-[#D9C89F]">/</span>
             <span className="text-white">Manufacturing Meets Distribution</span>
           </motion.div>
 
@@ -35,10 +35,10 @@ export default function AboutHero() {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.1 }}
-            className="inline-flex items-center gap-3 text-xs font-medium uppercase tracking-[0.24em] text-[#F2D48D] sm:text-sm"
+            className="inline-flex items-center gap-3 text-xs font-medium uppercase tracking-[0.24em] text-gold-light sm:text-sm"
           >
             About Us
-            <span aria-hidden="true" className="h-px w-14 bg-[#D6AD62] sm:w-20" />
+            <span aria-hidden="true" className="h-px w-14 bg-[#D9C89F] sm:w-20" />
           </motion.span>
 
           {/* Heading */}
@@ -46,10 +46,10 @@ export default function AboutHero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
-            className="mt-5 max-w-3xl font-serif text-[2.55rem] font-normal leading-[0.98] tracking-[-0.035em] text-[#F8F4E9] sm:text-5xl lg:text-6xl xl:text-7xl"
+            className="mt-5 max-w-3xl font-serif text-[2.55rem] font-normal leading-[0.98] tracking-[-0.035em] text-[#FAF8F3] sm:text-5xl lg:text-6xl xl:text-7xl"
           >
             <span className="block">Divyam Enterprises</span>
-            <span className="mt-1 block text-[#F6BD4A]">&amp; ADPS Packaging Co.</span>
+            <span className="mt-1 block text-[#D9C89F]">&amp; ADPS Packaging Co.</span>
           </motion.h1>
 
           {/* Description */}
@@ -73,7 +73,7 @@ export default function AboutHero() {
           >
             <Link
               to="/about#manufacturing"
-              className="inline-flex items-center gap-3 rounded-full bg-[#F6BD4A] px-7 py-3 text-sm font-semibold text-[#24180C] transition-all duration-300 hover:bg-[#E5A934]"
+              className="inline-flex items-center gap-3 rounded-full bg-[#D9C89F] px-7 py-3 text-sm font-semibold text-[#182D28] transition-all duration-300 hover:bg-[#826638]"
             >
               Our Story
               <ArrowRight size={17} />
@@ -81,7 +81,7 @@ export default function AboutHero() {
 
             <Link
               to="/contact"
-              className="inline-flex items-center rounded-full bg-[#F6BD4A] px-7 py-3 text-sm font-semibold text-[#24180C] transition-all duration-300 hover:bg-[#E5A934]"
+              className="inline-flex items-center rounded-full bg-[#D9C89F] px-7 py-3 text-sm font-semibold text-[#182D28] transition-all duration-300 hover:bg-[#826638]"
             >
               Contact Us
             </Link>

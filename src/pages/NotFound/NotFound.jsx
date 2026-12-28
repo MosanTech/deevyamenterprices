@@ -37,7 +37,7 @@ function Cloud({ className = '' }) {
       <svg viewBox="0 0 120 55" fill="none" className="w-full">
         <path
           d="M12 42C-2 35 7 20 22 21C23 7 43 3 53 17C64 4 83 11 83 24C105 17 119 29 111 42C103 52 24 53 12 42Z"
-          fill="#DDF6FF"
+          fill="#FAF8F3"
         />
       </svg>
     </motion.div>
@@ -46,8 +46,8 @@ function Cloud({ className = '' }) {
 
 export default function NotFound() {
   return (
-    <main className="min-h-screen bg-[#800000] p-3 sm:p-5">
-      <section className="relative mx-auto flex min-h-[calc(100vh-24px)] max-w-[1800px] items-center justify-center overflow-hidden rounded-[24px] border border-white/15 bg-[radial-gradient(ellipse_at_20%_25%,#A32626_0%,transparent_45%),radial-gradient(ellipse_at_85%_20%,#4A0909_0%,transparent_48%),linear-gradient(135deg,#800000_0%,#650000_48%,#360000_100%)] px-5 py-14 sm:min-h-[calc(100vh-40px)] sm:rounded-[30px]">
+    <main className="min-h-screen bg-[#174638] p-3 sm:p-5">
+      <section className="relative mx-auto flex min-h-[calc(100vh-24px)] max-w-[1800px] items-center justify-center overflow-hidden rounded-[24px] border border-white/15 bg-[radial-gradient(ellipse_at_20%_25%,#A32626_0%,transparent_45%),radial-gradient(ellipse_at_85%_20%,#4A0909_0%,transparent_48%),linear-gradient(135deg,#174638_0%,#12382E_48%,#360000_100%)] px-5 py-14 sm:min-h-[calc(100vh-40px)] sm:rounded-[30px]">
 
         {/* Background glow */}
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.08),transparent_55%)]" />
@@ -63,7 +63,7 @@ export default function NotFound() {
           transition={{ duration: 5, repeat: Infinity, ease: 'easeInOut' }}
           className="absolute left-[9%] top-[34%] hidden sm:block"
         >
-          <div className="mx-auto h-10 w-px bg-[#DDF6FF]/80" />
+          <div className="mx-auto h-10 w-px bg-[#FAF8F3]/80" />
           <span className="block -rotate-12 font-serif text-8xl font-bold text-[#E8F8FF]">
             4
           </span>
@@ -75,8 +75,8 @@ export default function NotFound() {
           transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut' }}
           className="absolute right-[10%] top-[30%] hidden sm:block"
         >
-          <div className="mx-auto h-10 w-px bg-[#DDF6FF]/80" />
-          <span className="block rotate-12 font-serif text-8xl font-bold text-[#B8F0F1]">
+          <div className="mx-auto h-10 w-px bg-[#FAF8F3]/80" />
+          <span className="block rotate-12 font-serif text-8xl font-bold text-[#D9C89F]">
             4
           </span>
         </motion.div>
@@ -107,13 +107,13 @@ export default function NotFound() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="-mt-12 flex items-center justify-center gap-2 sm:-mt-16 sm:gap-5"
           >
-            <span className="font-serif text-[6rem] font-bold leading-none text-[#FFE7BD] sm:text-[9rem] md:text-[11rem]">
+            <span className="font-serif text-[6rem] font-bold leading-none text-[#D9C89F] sm:text-[9rem] md:text-[11rem]">
               4
             </span>
-            <span className="font-serif text-[6rem] font-bold leading-none text-[#FFE7BD] sm:text-[9rem] md:text-[11rem]">
+            <span className="font-serif text-[6rem] font-bold leading-none text-[#D9C89F] sm:text-[9rem] md:text-[11rem]">
               0
             </span>
-            <span className="font-serif text-[6rem] font-bold leading-none text-[#FFE7BD] sm:text-[9rem] md:text-[11rem]">
+            <span className="font-serif text-[6rem] font-bold leading-none text-[#D9C89F] sm:text-[9rem] md:text-[11rem]">
               4
             </span>
           </motion.div>
@@ -137,7 +137,7 @@ export default function NotFound() {
           >
             <Link
               to="/"
-              className="group inline-flex items-center gap-3 rounded-full bg-white px-6 py-3 text-xs font-semibold text-[#800000] shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-[#FBF7EF] hover:shadow-xl"
+              className="group inline-flex items-center gap-3 rounded-full bg-white px-6 py-3 text-xs font-semibold text-[#174638] shadow-lg transition-all duration-300 hover:-translate-y-1 hover:bg-[#FBF7EF] hover:shadow-xl"
             >
               Send Bunny Home
               <ArrowRight

@@ -3,8 +3,8 @@ import { fadeUp, viewport } from '../../lib/motion'
 
 export default function SectionHeading({ title, text, align = 'center', tone = 'dark', className = '' }) {
   const alignCls = align === 'center' ? 'mx-auto text-center' : 'text-left'
-  const titleCls = tone === 'dark' ? 'text-[#191714]' : 'text-ivory'
-  const accentCls = tone === 'dark' ? 'text-[#C49A43]' : 'text-[#D6AD62]'
+  const titleCls = tone === 'dark' ? 'text-[#182D28]' : 'text-ivory'
+  const accentCls = tone === 'dark' ? 'text-[#826638]' : 'text-[#D9C89F]'
   const textCls = tone === 'dark' ? 'text-bark-soft' : 'text-ivory/75'
   const [accent, ...rest] = title.trim().split(/\s+/)
   return (

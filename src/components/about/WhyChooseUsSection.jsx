@@ -39,7 +39,7 @@ const reasons = [
 
 export default function WhyChooseUsSection() {
   return (
-    <section className="bg-[#FBF5EB] px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+    <section className="bg-[#FAF8F3] px-4 py-14 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
       <div className="mx-auto max-w-[1800px]">
 
         {/* Section Heading */}
@@ -50,19 +50,19 @@ export default function WhyChooseUsSection() {
           transition={{ duration: 0.7 }}
           className="mb-10 text-center sm:mb-12"
         >
-          <h2 className="font-serif text-[1.8rem] leading-tight tracking-tight text-[#191714] sm:text-4xl lg:text-5xl">
-            <span className="italic text-[#C49A43]">The Divyam</span>{' '}
+          <h2 className="font-serif text-[1.8rem] leading-tight tracking-tight text-[#182D28] sm:text-4xl lg:text-5xl">
+            <span className="italic text-[#826638]">The Divyam</span>{' '}
             Advantage
           </h2>
 
           {/* Decorative Divider */}
           <div className="mx-auto mt-5 flex max-w-[230px] items-center gap-3">
-            <span className="h-px flex-1 bg-[#B58A3C]" />
+            <span className="h-px flex-1 bg-[#826638]" />
             <Leaf
               size={21}
-              className="fill-[#641A25] text-[#641A25]"
+              className="fill-[#174638] text-[#174638]"
             />
-            <span className="h-px flex-1 bg-[#B58A3C]" />
+            <span className="h-px flex-1 bg-[#826638]" />
           </div>
         </motion.div>
 
@@ -81,10 +81,10 @@ export default function WhyChooseUsSection() {
                   duration: 0.55,
                   delay: index * 0.1,
                 }}
-                className="group flex min-h-[180px] flex-col items-center justify-center rounded-2xl border border-[#E9DFD0] bg-[#FFFDF8] px-3 py-6 text-center shadow-[0_3px_10px_rgba(62,39,19,0.06)] transition-all duration-300 hover:-translate-y-1 hover:border-[#D6B77D] hover:shadow-[0_10px_24px_rgba(62,39,19,0.10)] sm:min-h-[195px] sm:px-4 sm:py-7"
+                className="group flex min-h-[180px] flex-col items-center justify-center rounded-2xl border border-sand bg-white px-3 py-6 text-center shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-gold hover:shadow-soft sm:min-h-[195px] sm:px-4 sm:py-7"
               >
                 {/* Icon */}
-                <div className="mb-4 flex h-12 w-12 items-center justify-center text-[#B58A3C] transition-transform duration-300 group-hover:scale-110 sm:h-14 sm:w-14">
+                <div className="mb-4 flex h-12 w-12 items-center justify-center text-[#826638] transition-transform duration-300 group-hover:scale-110 sm:h-14 sm:w-14">
                   <Icon
                     size={43}
                     strokeWidth={1.6}
@@ -93,12 +93,12 @@ export default function WhyChooseUsSection() {
                 </div>
 
                 {/* Title */}
-                <h3 className="font-serif text-base font-bold leading-snug text-[#201B17] sm:text-lg">
+                <h3 className="font-serif text-base font-bold leading-snug text-heading sm:text-lg">
                   {reason.title}
                 </h3>
 
                 {/* Description */}
-                <p className="mt-2 max-w-[220px] text-xs leading-relaxed text-[#403A33] sm:text-sm">
+                <p className="mt-2 max-w-[220px] text-xs leading-relaxed text-[#53655F] sm:text-sm">
                   {reason.description}
                 </p>
               </motion.article>

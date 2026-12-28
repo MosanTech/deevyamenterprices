@@ -4,7 +4,7 @@ import { CONTACT, whatsappLink } from './contactInfo'
 /* Shared building blocks for both enquiry forms. */
 
 const control =
-  'w-full rounded-lg border border-sand bg-white px-4 text-[15px] text-bark outline-none transition placeholder:text-bark-soft/55 focus:border-[#800000] focus:ring-2 focus:ring-[#800000]/15'
+  'w-full rounded-lg border border-sand bg-white px-4 text-[15px] text-bark outline-none transition placeholder:text-bark-soft/55 focus:border-[#174638] focus:ring-2 focus:ring-[#174638]/15'
 
 function Label({ htmlFor, required, children }) {
   return (
@@ -84,7 +84,7 @@ export function TextAreaField({ label, name, required = false, rows = 4, placeho
 export function FormGroup({ title, children }) {
   return (
     <fieldset className="min-w-0">
-      <legend className="mb-4 font-serif text-lg text-[#800000]">{title}</legend>
+      <legend className="mb-4 font-serif text-lg text-[#174638]">{title}</legend>
       <div className="grid gap-5 sm:grid-cols-2">{children}</div>
     </fieldset>
   )
@@ -95,7 +95,7 @@ export function SubmitRow({ children }) {
     <div className="border-t border-sand pt-6">
       <button
         type="submit"
-        className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#800000] px-8 py-3.5 text-sm font-medium text-ivory transition-colors hover:bg-[#660000] sm:w-auto"
+        className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#174638] px-8 py-3.5 text-sm font-medium text-ivory transition-colors hover:bg-[#12382E] sm:w-auto"
       >
         <Mail size={17} aria-hidden="true" />
         {children}
@@ -110,8 +110,8 @@ export function SubmitRow({ children }) {
 /* Shown after the form is submitted. The form stays in the page (hidden), so "Edit details" keeps what was typed. */
 export function EmailSuccess({ href, onEdit }) {
   return (
-    <div role="status" className="rounded-xl border border-[#800000]/20 bg-cream/60 px-6 py-10 text-center sm:px-10">
-      <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[#800000] text-ivory">
+    <div role="status" className="rounded-xl border border-[#174638]/20 bg-cream/60 px-6 py-10 text-center sm:px-10">
+      <span className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[#174638] text-ivory">
         <Check size={22} aria-hidden="true" />
       </span>
       <h4 className="mt-5 font-serif text-2xl">Your email draft is ready.</h4>
@@ -121,25 +121,25 @@ export function EmailSuccess({ href, onEdit }) {
       <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
         <a
           href={href}
-          className="inline-flex items-center justify-center gap-2 rounded-full bg-[#800000] px-6 py-3 text-sm font-medium text-ivory transition-colors hover:bg-[#660000]"
+          className="inline-flex items-center justify-center gap-2 rounded-full bg-[#174638] px-6 py-3 text-sm font-medium text-ivory transition-colors hover:bg-[#12382E]"
         >
           <Mail size={16} aria-hidden="true" /> Open email again
         </a>
         <button
           type="button"
           onClick={onEdit}
-          className="rounded-full border border-[#800000] px-6 py-3 text-sm font-medium text-[#800000] transition-colors hover:bg-cream"
+          className="rounded-full border border-[#174638] px-6 py-3 text-sm font-medium text-[#174638] transition-colors hover:bg-cream"
         >
           Edit details
         </button>
       </div>
       <p className="mt-6 text-sm text-bark-soft">
         No email app on this device?{' '}
-        <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="font-medium text-[#800000] underline underline-offset-4">
+        <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="font-medium text-[#174638] underline underline-offset-4">
           Message us on WhatsApp
         </a>{' '}
         or call{' '}
-        <a href={`tel:${CONTACT.phoneDial}`} className="font-medium text-[#800000] underline underline-offset-4">
+        <a href={`tel:${CONTACT.phoneDial}`} className="font-medium text-[#174638] underline underline-offset-4">
           {CONTACT.phoneDisplay}
         </a>
         .

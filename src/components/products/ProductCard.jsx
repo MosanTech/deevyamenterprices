@@ -12,7 +12,7 @@ export default function ProductCard({ product }) {
   const { price, isFrom } = getStartingPrice(product)
 
   return (
-    <article className="group relative flex flex-col overflow-hidden rounded-2xl border border-sand/80 bg-ivory transition-shadow duration-300 hover:shadow-lift">
+    <article className="group relative flex flex-col overflow-hidden rounded-2xl border border-sand/80 bg-white transition-shadow duration-300 hover:shadow-lift">
       <Link
         to={`/products/${product.slug}`}
         className="flex flex-1 flex-col focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-forest"

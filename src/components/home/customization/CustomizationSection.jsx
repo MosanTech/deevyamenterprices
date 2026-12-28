@@ -75,7 +75,7 @@ export default function CustomizationSection() {
 
   return (
     <section
-      className="relative isolate mx-3 overflow-hidden rounded-[24px] bg-[#F8F6EF] bg-cover bg-center bg-no-repeat px-3 py-12 sm:mx-5 sm:rounded-[30px] sm:px-6 sm:py-16 lg:mx-8 lg:rounded-[36px] lg:px-8 lg:py-20"
+      className="relative isolate mx-3 overflow-hidden rounded-[24px] bg-[#FAF8F3] bg-cover bg-center bg-no-repeat px-3 py-12 sm:mx-5 sm:rounded-[30px] sm:px-6 sm:py-16 lg:mx-8 lg:rounded-[36px] lg:px-8 lg:py-20"
       style={{
         backgroundImage: `url(${customizationBg})`,
       }}
@@ -86,7 +86,7 @@ export default function CustomizationSection() {
       aria-label="The Divyam Showroom"
     >
       {/* Soft background overlay */}
-      <div className="pointer-events-none absolute inset-0 -z-10 bg-[#FFF9ED]/15" />
+      <div className="pointer-events-none absolute inset-0 -z-10 bg-[#FAF8F3]/15" />
 
       <div className="relative z-10 mx-auto max-w-[1600px]">
 
@@ -98,11 +98,11 @@ export default function CustomizationSection() {
           transition={{ duration: 0.7 }}
           className="mb-8 text-center sm:mb-12 lg:mb-14"
         >
-          <span className="inline-block font-serif text-sm font-bold uppercase tracking-[0.13em] text-[#941B1B] sm:text-base lg:text-xl">
+          <span className="inline-block font-serif text-sm font-bold uppercase tracking-[0.13em] text-[#174638] sm:text-base lg:text-xl">
             The Divyam Showroom
           </span>
 
-          <div className="mx-auto mt-3 h-[2px] w-20 bg-[#C49A43] sm:w-28" />
+          <div className="mx-auto mt-3 h-[2px] w-20 bg-[#826638] sm:w-28" />
         </motion.div>
 
         {/* Carousel */}
@@ -164,27 +164,27 @@ export default function CustomizationSection() {
                   <div
                     className={`relative h-full w-full overflow-hidden rounded-[17px] border transition-colors duration-500 sm:rounded-[23px] ${
                       isActive
-                        ? 'border-[#C49A43] bg-[#DCCDBA] shadow-[0_25px_65px_rgba(48,26,18,0.22)]'
-                        : 'border-[#DCCDAE]/70 bg-[#EAE1D4] shadow-[0_12px_35px_rgba(48,26,18,0.12)]'
+                        ? 'border-[#826638] bg-[#EAE4D9] shadow-[0_25px_65px_rgba(48,26,18,0.22)]'
+                        : 'border-[#D8CDB8]/70 bg-[#EAE4D9] shadow-[0_12px_35px_rgba(48,26,18,0.12)]'
                     }`}
                   >
                     {/* Temporary Media Placeholder */}
                     <div
                       className={`absolute inset-0 ${
                         isActive
-                          ? 'bg-gradient-to-br from-[#E8D8C2] via-[#CDB99F] to-[#A99178]'
-                          : 'bg-gradient-to-br from-[#F1E8D8] via-[#DCCDBA] to-[#B9A58D]'
+                          ? 'bg-gradient-to-br from-cream via-[#D8CDB8] to-[#A99178]'
+                          : 'bg-gradient-to-br from-cream via-[#D8CDB8] to-[#A99178]'
                       }`}
                     />
 
                     {isActive && (
                       <div className="absolute inset-0 flex items-center justify-center">
                         <div className="text-center">
-                          <span className="font-serif text-5xl italic text-[#941B1B]/55 sm:text-7xl">
+                          <span className="font-serif text-5xl italic text-[#174638]/55 sm:text-7xl">
                             {String(card.id).padStart(2, '0')}
                           </span>
 
-                          <p className="mt-2 text-[8px] font-semibold uppercase tracking-[0.2em] text-[#49352A]/65 sm:text-[10px]">
+                          <p className="mt-2 text-[8px] font-semibold uppercase tracking-[0.2em] text-[#53655F]/65 sm:text-[10px]">
                             Media Coming Soon
                           </p>
                         </div>
@@ -193,13 +193,13 @@ export default function CustomizationSection() {
 
                     {!isActive && (
                       <div className="absolute inset-0 flex items-center justify-center">
-                        <span className="font-serif text-3xl italic text-[#49352A]/35 sm:text-5xl">
+                        <span className="font-serif text-3xl italic text-[#53655F]/35 sm:text-5xl">
                           {String(card.id).padStart(2, '0')}
                         </span>
                       </div>
                     )}
 
-                    <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#211812]/25 to-transparent" />
+                    <div className="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#12382E]/25 to-transparent" />
                   </div>
                 </motion.div>
               )
@@ -214,7 +214,7 @@ export default function CustomizationSection() {
               type="button"
               onClick={prevSlide}
               aria-label="Previous card"
-              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#C49A43]/80 bg-white/30 text-[#A47A36] transition-all duration-300 hover:bg-[#941B1B] hover:text-white sm:h-12 sm:w-12"
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#826638]/80 bg-white/30 text-[#826638] transition-all duration-300 hover:bg-[#174638] hover:text-white sm:h-12 sm:w-12"
             >
               <ChevronLeft size={18} />
             </button>
@@ -230,8 +230,8 @@ export default function CustomizationSection() {
                   aria-current={activeIndex === index ? 'true' : undefined}
                   className={`rounded-full transition-all duration-300 ${
                     activeIndex === index
-                      ? 'h-2.5 w-2.5 bg-[#941B1B]'
-                      : 'h-2 w-2 border border-[#C49A43] bg-transparent hover:bg-[#C49A43]'
+                      ? 'h-2.5 w-2.5 bg-[#174638]'
+                      : 'h-2 w-2 border border-[#826638] bg-transparent hover:bg-[#826638]'
                   }`}
                 />
               ))}
@@ -242,7 +242,7 @@ export default function CustomizationSection() {
               type="button"
               onClick={nextSlide}
               aria-label="Next card"
-              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#C49A43]/80 bg-white/30 text-[#A47A36] transition-all duration-300 hover:bg-[#941B1B] hover:text-white sm:h-12 sm:w-12"
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[#826638]/80 bg-white/30 text-[#826638] transition-all duration-300 hover:bg-[#174638] hover:text-white sm:h-12 sm:w-12"
             >
               <ChevronRight size={18} />
             </button>

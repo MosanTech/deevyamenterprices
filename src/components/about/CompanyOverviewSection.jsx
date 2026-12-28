@@ -52,27 +52,27 @@ function CompanyCard({ company, index }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.15 }}
       transition={{ duration: 0.7, delay: index * 0.15 }}
-      className="group grid h-full grid-cols-1 gap-6 rounded-2xl border border-[#E8DDCC] bg-[#FBF8F1] p-5 shadow-[0_5px_18px_rgba(65,42,20,0.07)] transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_12px_30px_rgba(65,42,20,0.12)] sm:p-7 md:grid-cols-[1fr_0.72fr] md:gap-5 lg:p-8"
+      className="group grid h-full grid-cols-1 gap-6 rounded-2xl border border-sand bg-white p-5 shadow-soft transition-all duration-500 hover:-translate-y-1 hover:shadow-soft sm:p-7 md:grid-cols-[1fr_0.72fr] md:gap-5 lg:p-8"
     >
       {/* Text content */}
       <div className="flex min-w-0 flex-col justify-center">
         {/* Brand name */}
         <div className="mb-5">
-          <h3 className="font-serif text-3xl font-bold leading-none tracking-tight text-[#4A171A] sm:text-4xl">
+          <h3 className="font-serif text-3xl font-bold leading-none tracking-tight text-[#174638] sm:text-4xl">
             {company.name}
           </h3>
-          <p className="mt-1 font-serif text-xl font-semibold text-[#4A171A] sm:text-2xl">
+          <p className="mt-1 font-serif text-xl font-semibold text-[#174638] sm:text-2xl">
             {company.subName}
           </p>
         </div>
 
         {/* Company type */}
-        <span className="mb-5 inline-flex w-fit rounded-full bg-[#D9A844] px-4 py-2 text-[10px] font-bold tracking-wide text-[#28190D] sm:text-xs">
+        <span className="mb-5 inline-flex w-fit rounded-full bg-cream px-4 py-2 text-[10px] font-bold tracking-wide text-forest sm:text-xs">
           {company.label}
         </span>
 
         {/* Description */}
-        <p className="text-sm leading-6 text-[#39332C] sm:text-[15px] sm:leading-7">
+        <p className="text-sm leading-6 text-bark sm:text-[15px] sm:leading-7">
           {company.description}
         </p>
 
@@ -83,9 +83,9 @@ function CompanyCard({ company, index }) {
               <Icon
                 size={24}
                 strokeWidth={1.7}
-                className="shrink-0 text-[#A77A32]"
+                className="shrink-0 text-gold-deep"
               />
-              <span className="text-sm font-medium text-[#302A24] sm:text-base">
+              <span className="text-sm font-medium text-heading sm:text-base">
                 {text}
               </span>
             </li>
@@ -114,7 +114,7 @@ function CompanyCard({ company, index }) {
 
 export default function CompanyOverviewSection() {
   return (
-    <section aria-label="Manufacturing Meets Distribution" className="bg-[#F8F5ED] px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
+    <section aria-label="Manufacturing Meets Distribution" className="bg-[#FAF8F3] px-4 py-12 sm:px-6 sm:py-16 lg:px-8 lg:py-20">
       <h2 className="sr-only">Manufacturing Meets Distribution</h2>
       <div className="mx-auto grid max-w-[1800px] grid-cols-1 items-stretch gap-5 lg:grid-cols-2 lg:gap-7">
         {companies.map((company, index) => (

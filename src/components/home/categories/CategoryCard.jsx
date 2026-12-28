@@ -11,7 +11,7 @@ export default function CategoryCard({ category }) {
         aria-label={`Explore ${category.name}`}
         className="
           group flex h-full flex-col overflow-hidden
-          rounded-xl border border-[#EAE5DC]
+          rounded-xl border border-[#EAE4D9]
           bg-white
           shadow-[0_2px_8px_rgba(40,30,15,0.07)]
           transition-all duration-300
@@ -21,7 +21,7 @@ export default function CategoryCard({ category }) {
         "
       >
         {/* Image */}
-        <div className="relative aspect-square w-full overflow-hidden bg-[#F1EDE4]">
+        <div className="relative aspect-square w-full overflow-hidden bg-[#EAE4D9]">
           <img
             src={category.image}
             alt={category.name}
@@ -38,9 +38,9 @@ export default function CategoryCard({ category }) {
         <div className="flex min-h-[42px] flex-1 items-center justify-center px-1.5 py-2 text-center sm:min-h-[54px] sm:px-3 sm:py-3">
           <h3 className="
             font-serif text-[10px] leading-snug
-            text-[#29231D]
+            text-[#182D28]
             transition-colors duration-300
-            group-hover:text-[#941B1B]
+            group-hover:text-[#174638]
             sm:text-sm
             lg:text-base
           ">

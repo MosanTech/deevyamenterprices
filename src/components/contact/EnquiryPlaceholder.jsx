@@ -12,7 +12,7 @@ export default function EnquiryPlaceholder() {
       <div className="mt-6 flex flex-col gap-3 sm:flex-row">
         <a
           href={`tel:${CONTACT.phoneDial}`}
-          className="inline-flex items-center justify-center gap-2 rounded-full bg-[#800000] px-6 py-3 text-sm font-medium text-ivory transition-colors hover:bg-[#660000]"
+          className="inline-flex items-center justify-center gap-2 rounded-full bg-[#174638] px-6 py-3 text-sm font-medium text-ivory transition-colors hover:bg-[#12382E]"
         >
           <Phone size={16} aria-hidden="true" /> {CONTACT.phoneDisplay}
         </a>
@@ -20,7 +20,7 @@ export default function EnquiryPlaceholder() {
           href={whatsappLink()}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center gap-2 rounded-full border border-[#800000] px-6 py-3 text-sm font-medium text-[#800000] transition-colors hover:bg-cream"
+          className="inline-flex items-center justify-center gap-2 rounded-full border border-[#174638] px-6 py-3 text-sm font-medium text-[#174638] transition-colors hover:bg-cream"
         >
           <MessageCircle size={16} aria-hidden="true" /> WhatsApp
           <span className="sr-only"> (opens in a new tab)</span>

@@ -4,20 +4,22 @@ export default {
   theme: {
     extend: {
       colors: {
-        ivory: '#FBF7EF',
-        cream: '#F3EBDB',
-        sand: '#E6D9BF',
-        forest: { DEFAULT: '#301A12', deep: '#211812', soft: '#49352A' },
-        bark: { DEFAULT: '#3A2A1E', soft: '#6B5744' },
-        gold: { DEFAULT: '#B8934A', light: '#D6B878', deep: '#8F6F32' },
+        ivory: '#FAF8F3',
+        cream: '#EAE4D9',
+        sand: '#D8CDB8',
+        forest: { DEFAULT: '#174638', deep: '#12382E', soft: '#205846' },
+        heading: '#182D28',
+        bark: { DEFAULT: '#263B35', soft: '#53655F' },
+        gold: { DEFAULT: '#C4A36A', light: '#D9C89F', deep: '#826638' },
+        ocean: '#0089AC',
       },
       fontFamily: {
-        serif: ['"Fraunces"', 'Georgia', 'serif'],
+        serif: ['"Playfair Display"', 'Georgia', 'serif'],
         sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
       },
       boxShadow: {
-        soft: '0 10px 30px -12px rgba(58,42,30,.25)',
-        lift: '0 24px 50px -20px rgba(31,59,45,.35)',
+        soft: '0 8px 24px -14px rgba(24,45,40,.16)',
+        lift: '0 16px 32px -20px rgba(23,70,56,.22)',
       },
     },
   },

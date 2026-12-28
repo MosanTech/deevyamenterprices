@@ -24,7 +24,7 @@ export default function ContactDetails() {
       <div className="container-x grid gap-10 py-14 sm:py-20 lg:grid-cols-[1fr_1.05fr] lg:gap-14 lg:py-24">
         <div>
           <h2 id="direct-contact-heading" className="font-serif text-[1.8rem] leading-tight tracking-tight text-ivory sm:text-4xl lg:text-5xl">
-            <span className="italic text-[#D6AD62]">Talk with</span>{' '}
+            <span className="italic text-[#D9C89F]">Talk with</span>{' '}
             Our Team
           </h2>
           <p className="mt-3 max-w-md text-[15px] leading-relaxed text-ivory/75">
@@ -86,7 +86,7 @@ export default function ContactDetails() {
             href={directionsUrl()}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center justify-center gap-2 border-t border-sand px-4 py-3.5 text-sm font-medium text-[#800000] transition-colors hover:bg-[#800000] hover:text-ivory"
+            className="flex items-center justify-center gap-2 border-t border-sand px-4 py-3.5 text-sm font-medium text-[#174638] transition-colors hover:bg-[#174638] hover:text-ivory"
           >
             <Navigation size={16} aria-hidden="true" /> Get directions
             <span className="sr-only">(opens in a new tab)</span>

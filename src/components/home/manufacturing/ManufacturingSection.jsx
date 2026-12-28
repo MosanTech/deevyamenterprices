@@ -46,11 +46,11 @@ export default function ManufacturingSection() {
   return (
     <section
       id="manufacturing"
-      className="bg-[#F5F2E9] px-3 py-4 sm:px-4 sm:py-5 lg:px-5"
+      className="bg-[#FAF8F3] px-3 py-4 sm:px-4 sm:py-5 lg:px-5"
       aria-labelledby="mfg-heading"
     >
       <div
-        className="relative mx-auto max-w-[1800px] overflow-hidden rounded-2xl bg-[#191814] px-5 py-8 text-[#F8F4E9] shadow-xl sm:rounded-[1.5rem] sm:px-8 sm:py-10 lg:px-14 lg:py-14 xl:px-16"
+        className="relative mx-auto max-w-[1800px] overflow-hidden rounded-2xl bg-[#182D28] px-5 py-8 text-[#FAF8F3] shadow-xl sm:rounded-[1.5rem] sm:px-8 sm:py-10 lg:px-14 lg:py-14 xl:px-16"
         style={{
           backgroundImage: `url(${manufacturingBg})`,
           backgroundSize: '1000px auto',
@@ -72,7 +72,7 @@ export default function ManufacturingSection() {
             className="min-w-0"
           >
             <motion.div variants={fadeUp}>
-              <span className="inline-flex rounded-full bg-[#A72C27] px-4 py-2 text-xs font-medium text-white sm:text-sm">
+              <span className="inline-flex rounded-full bg-[#174638] px-4 py-2 text-xs font-medium text-white sm:text-sm">
                 About ADPS Packaging Co.
               </span>
             </motion.div>
@@ -80,9 +80,9 @@ export default function ManufacturingSection() {
             <motion.h2
               variants={fadeUp}
               id="mfg-heading"
-              className="mt-5 max-w-2xl font-serif text-[1.8rem] font-normal leading-tight tracking-tight text-[#F8F4E9] sm:mt-6 sm:text-4xl lg:text-5xl"
+              className="mt-5 max-w-2xl font-serif text-[1.8rem] font-normal leading-tight tracking-tight text-[#FAF8F3] sm:mt-6 sm:text-4xl lg:text-5xl"
             >
-              <span className="italic text-[#D6AD62]">Made with</span>{' '}
+              <span className="italic text-[#D9C89F]">Made with</span>{' '}
               Precision
             </motion.h2>
 
@@ -96,7 +96,7 @@ export default function ManufacturingSection() {
             <motion.div variants={fadeUp} className="mt-5 sm:mt-6">
               <a
                 href="#manufacturing"
-                className="group inline-flex items-center gap-2 border-b border-[#B99A62]/50 pb-2 text-sm font-medium text-[#E8D6AE] transition-colors hover:text-white"
+                className="group inline-flex items-center gap-2 border-b border-gold/50 pb-2 text-sm font-medium text-gold-light transition-colors hover:text-white"
               >
                 Explore Our Manufacturing
                 <span className="transition-transform duration-300 group-hover:translate-x-1">
@@ -107,7 +107,7 @@ export default function ManufacturingSection() {
 
             <motion.div
               variants={fadeUp}
-              className="my-7 h-px w-full bg-[#C4A56C]/35 sm:my-8"
+              className="my-7 h-px w-full bg-[#826638]/35 sm:my-8"
             />
 
             {/* Manufacturing Highlights */}
@@ -121,10 +121,10 @@ export default function ManufacturingSection() {
                   <Icon
                     size={22}
                     strokeWidth={1.5}
-                    className="mb-3 text-[#D6AD62]"
+                    className="mb-3 text-[#D9C89F]"
                   />
 
-                  <h3 className="font-serif text-base leading-snug text-[#F8F0DE] sm:text-lg">
+                  <h3 className="font-serif text-base leading-snug text-[#FAF8F3] sm:text-lg">
                     {title}
                   </h3>
 
@@ -161,11 +161,11 @@ export default function ManufacturingSection() {
             {/* LEFT: TALL VERTICAL IMAGE */}
             <motion.div
               variants={imageReveal}
-              className="group relative min-h-0 overflow-hidden rounded-xl border border-[#C49A43]/25 bg-[#2A2119] sm:rounded-2xl"
+              className="group relative min-h-0 overflow-hidden rounded-xl border border-[#826638]/25 bg-[#182D28] sm:rounded-2xl"
             >
               <img
                 src={machine}
-                alt="Paper cup manufacturing machine at ADPS Packaging Co."
+                  alt="Paper cup manufacturing machine at ADPS Packaging Co."
                 loading="lazy"
                 className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
               />
@@ -177,7 +177,7 @@ export default function ManufacturingSection() {
               {/* TOP: FACTORY IMAGE */}
               <motion.div
                 variants={imageReveal}
-                className="group relative min-h-0 overflow-hidden rounded-xl border border-[#C49A43]/25 bg-[#2A2119] sm:rounded-2xl"
+                className="group relative min-h-0 overflow-hidden rounded-xl border border-[#826638]/25 bg-[#182D28] sm:rounded-2xl"
               >
                 <img
                   src={exterior}
@@ -190,7 +190,7 @@ export default function ManufacturingSection() {
               {/* BOTTOM: LOGO CARD */}
               <motion.div
                 variants={fadeUp}
-                className="flex min-h-0 flex-col items-center justify-center overflow-hidden rounded-xl border border-[#DCCDAE] bg-[#F5F0E5] px-2 py-3 text-center sm:rounded-2xl sm:px-5 sm:py-6"
+                className="flex min-h-0 flex-col items-center justify-center overflow-hidden rounded-xl border border-[#D8CDB8] bg-[#FAF8F3] px-2 py-3 text-center sm:rounded-2xl sm:px-5 sm:py-6"
               >
                 <img
                   src={adpsLogo}
@@ -198,13 +198,13 @@ export default function ManufacturingSection() {
                   className="max-h-12 w-full max-w-[125px] object-contain sm:max-h-20 sm:max-w-[190px]"
                 />
 
-                <div className="mt-3 h-px w-9 shrink-0 bg-[#B99A62] sm:mt-5 sm:w-12" />
+                <div className="mt-3 h-px w-9 shrink-0 bg-[#826638] sm:mt-5 sm:w-12" />
 
-                <p className="mt-3 font-serif text-sm leading-snug text-[#392719] sm:mt-4 sm:text-xl">
+                <p className="mt-3 font-serif text-sm leading-snug text-[#182D28] sm:mt-4 sm:text-xl">
                   ADPS Packaging Co.
                 </p>
 
-                <p className="mt-1.5 max-w-[170px] text-[9px] leading-relaxed text-[#786B5B] sm:mt-2 sm:text-xs">
+                <p className="mt-1.5 max-w-[170px] text-[9px] leading-relaxed text-bark-soft sm:mt-2 sm:text-xs">
                   Manufacturing Paper Cups & Paper Glasses
                 </p>
               </motion.div>

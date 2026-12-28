@@ -80,7 +80,7 @@ export default function Preloader({ onComplete }) {
         transition={{ duration: 0.7, ease: 'easeInOut' }}
         className="fixed inset-0 z-[9999] flex min-h-[100dvh] items-center justify-center overflow-hidden bg-[#fff8ed] p-1.5 sm:p-2"
       >
-        <section className="relative flex min-h-[calc(100dvh-12px)] w-full max-w-[1800px] items-center justify-center overflow-hidden rounded-[15px] border border-[#4a100e] bg-[#fff8ed] sm:min-h-[calc(100dvh-16px)] sm:rounded-[18px]">
+        <section className="relative flex min-h-[calc(100dvh-12px)] w-full max-w-[1800px] items-center justify-center overflow-hidden rounded-[15px] border border-forest bg-ivory sm:min-h-[calc(100dvh-16px)] sm:rounded-[18px]">
           {/* Warm paper-like background */}
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_50%_38%,rgba(255,255,255,0.72),transparent_65%),linear-gradient(135deg,rgba(217,176,116,0.08),transparent_42%,rgba(225,191,146,0.1))]" />
 
@@ -94,31 +94,31 @@ export default function Preloader({ onComplete }) {
 
           {/* Burgundy and gold corner ribbons */}
           <svg className="pointer-events-none absolute left-0 top-0 h-[150px] w-[min(49vw,500px)] sm:h-[205px]" viewBox="0 0 500 205" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M0 0h500C377 23 270 52 185 111 113 161 58 189 0 179V0Z" fill="#760D19" />
-            <path d="M0 135c73-4 118-30 178-75C258 0 348 13 500 0 354 35 281 58 205 111 126 166 70 199 0 205v-70Z" fill="#D6A34B" />
-            <path d="M0 132c70-3 120-28 182-73C270 0 365 10 500 0" stroke="#F7D994" strokeWidth="2" />
+            <path d="M0 0h500C377 23 270 52 185 111 113 161 58 189 0 179V0Z" fill="#174638" />
+            <path d="M0 135c73-4 118-30 178-75C258 0 348 13 500 0 354 35 281 58 205 111 126 166 70 199 0 205v-70Z" fill="#826638" />
+            <path d="M0 132c70-3 120-28 182-73C270 0 365 10 500 0" stroke="#C4A36A" strokeWidth="2" />
           </svg>
           <svg className="pointer-events-none absolute bottom-0 right-0 h-[145px] w-[min(50vw,520px)] sm:h-[200px]" viewBox="0 0 520 200" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M520 200H0c133-14 217-38 302-83 71-38 141-61 218-55v138Z" fill="#760D19" />
-            <path d="M520 91c-88-3-145 18-215 56C220 165 132 190 0 200c145-27 211-52 293-96 79-42 144-62 227-53v40Z" fill="#D6A34B" />
-            <path d="M520 95c-89-7-152 20-221 56C220 189 125 198 0 200" stroke="#F7D994" strokeWidth="2" />
+            <path d="M520 200H0c133-14 217-38 302-83 71-38 141-61 218-55v138Z" fill="#174638" />
+            <path d="M520 91c-88-3-145 18-215 56C220 165 132 190 0 200c145-27 211-52 293-96 79-42 144-62 227-53v40Z" fill="#826638" />
+            <path d="M520 95c-89-7-152 20-221 56C220 189 125 198 0 200" stroke="#C4A36A" strokeWidth="2" />
           </svg>
 
           {/* Fine line-art illustrations */}
-          <div className="pointer-events-none absolute -left-5 top-[43%] hidden w-[145px] text-[#C28C54]/45 sm:block sm:w-[175px] lg:w-[205px]">
+          <div className="pointer-events-none absolute -left-5 top-[43%] hidden w-[145px] text-[#826638]/45 sm:block sm:w-[175px] lg:w-[205px]">
             <LineArtCup className="h-auto w-full" />
           </div>
-          <div className="pointer-events-none absolute right-0 top-0 hidden h-[155px] w-[190px] text-[#BD8B50]/45 sm:block sm:h-[190px] sm:w-[240px]">
+          <div className="pointer-events-none absolute right-0 top-0 hidden h-[155px] w-[190px] text-gold/45 sm:block sm:h-[190px] sm:w-[240px]">
             <DecorativeLeaves />
           </div>
-          <div className="pointer-events-none absolute -right-7 top-[45%] hidden w-[185px] text-[#C28C54]/45 sm:block sm:w-[230px] lg:w-[260px]">
+          <div className="pointer-events-none absolute -right-7 top-[45%] hidden w-[185px] text-[#826638]/45 sm:block sm:w-[230px] lg:w-[260px]">
             <LineArtBox className="h-auto w-full" />
           </div>
 
           {/* Soft landscape along the bottom */}
           <svg className="pointer-events-none absolute bottom-0 left-0 h-[70px] w-full sm:h-[95px]" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M0 40c130 14 171 47 302 41 112-5 170-45 286-39 113 5 148 45 273 36 117-9 191-50 339-34v56H0V40Z" fill="#E8D6BC" fillOpacity=".42" />
-            <path d="M0 59c126-2 194 28 306 25 99-3 156-31 259-26 116 5 178 30 278 24 143-8 225-41 357-27v45H0V59Z" fill="#DCC5A3" fillOpacity=".25" />
+            <path d="M0 40c130 14 171 47 302 41 112-5 170-45 286-39 113 5 148 45 273 36 117-9 191-50 339-34v56H0V40Z" fill="#EAE4D9" fillOpacity=".42" />
+            <path d="M0 59c126-2 194 28 306 25 99-3 156-31 259-26 116 5 178 30 278 24 143-8 225-41 357-27v45H0V59Z" fill="#D8CDB8" fillOpacity=".25" />
           </svg>
 
           {/* Centered brand and progress */}
@@ -129,11 +129,11 @@ export default function Preloader({ onComplete }) {
               transition={{ duration: 0.8 }}
               className="flex flex-col items-center"
             >
-              <div className="relative mb-1 text-[#641019] drop-shadow-[0_0_14px_rgba(184,121,45,0.34)]">
+              <div className="relative mb-1 text-[#174638] drop-shadow-[0_0_14px_rgba(184,121,45,0.34)]">
                 <CupSoda size={64} strokeWidth={1.3} className="sm:h-[76px] sm:w-[76px]" />
-                <Leaf size={37} className="absolute -right-5 top-4 -rotate-[35deg] fill-[#B8792D] text-[#B8792D] sm:-right-6 sm:top-5 sm:h-[43px] sm:w-[43px]" />
+                <Leaf size={37} className="absolute -right-5 top-4 -rotate-[35deg] fill-[#826638] text-[#826638] sm:-right-6 sm:top-5 sm:h-[43px] sm:w-[43px]" />
               </div>
-              <h1 className="font-serif text-[2.8rem] font-bold leading-[0.82] tracking-[-0.055em] text-[#641019] sm:text-7xl">
+              <h1 className="font-serif text-[2.8rem] font-bold leading-[0.82] tracking-[-0.055em] text-[#174638] sm:text-7xl">
                 Divyam
                 <span className="mt-1 block text-[2.35rem] sm:text-5xl">Enterprises</span>
               </h1>
@@ -145,18 +145,18 @@ export default function Preloader({ onComplete }) {
               transition={{ delay: 0.25, duration: 0.7 }}
               className="mt-6 flex w-full items-center justify-center gap-2 sm:mt-7 sm:gap-4"
             >
-              <span className="h-px w-7 shrink-0 bg-[#B58A3C] sm:w-16" />
-              <p className="whitespace-nowrap text-[9px] font-bold uppercase tracking-[0.14em] text-[#681019] min-[380px]:text-[10px] sm:text-sm sm:tracking-[0.22em]">
+              <span className="h-px w-7 shrink-0 bg-[#826638] sm:w-16" />
+              <p className="whitespace-nowrap text-[9px] font-bold uppercase tracking-[0.14em] text-[#174638] min-[380px]:text-[10px] sm:text-sm sm:tracking-[0.22em]">
                 Packaging Solutions for Businesses
               </p>
-              <span className="h-px w-7 shrink-0 bg-[#B58A3C] sm:w-16" />
+              <span className="h-px w-7 shrink-0 bg-[#826638] sm:w-16" />
             </motion.div>
 
             <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4, duration: 0.7 }}
-              className="mt-5 grid w-full max-w-[480px] grid-cols-3 divide-x divide-[#B58A3C]/70 sm:mt-6"
+              className="mt-5 grid w-full max-w-[480px] grid-cols-3 divide-x divide-[#826638]/70 sm:mt-6"
             >
               {[
                 { icon: Factory, label: <>Manufacturing<br />(ADPS)</> },
@@ -169,8 +169,8 @@ export default function Preloader({ onComplete }) {
                   transition={{ duration: 3, repeat: Infinity, delay: index * 0.3 }}
                   className="flex min-w-0 flex-col items-center gap-1.5 px-1.5 sm:gap-2 sm:px-4"
                 >
-                  <Icon size={32} strokeWidth={1.5} className="text-[#A87527] sm:h-10 sm:w-10" />
-                  <p className="text-[10px] font-medium leading-[1.2] text-[#351D17] min-[380px]:text-[11px] sm:text-sm sm:leading-4">{label}</p>
+                  <Icon size={32} strokeWidth={1.5} className="text-gold-deep sm:h-10 sm:w-10" />
+                  <p className="text-[10px] font-medium leading-[1.2] text-[#182D28] min-[380px]:text-[11px] sm:text-sm sm:leading-4">{label}</p>
                 </motion.div>
               ))}
             </motion.div>
@@ -182,14 +182,14 @@ export default function Preloader({ onComplete }) {
               className="mt-6 w-full max-w-[390px] sm:mt-7"
             >
               <div className="mb-2 flex justify-center sm:mb-2.5">
-                <Leaf size={22} className="fill-[#681019] text-[#681019] sm:h-6 sm:w-6" />
+                <Leaf size={22} className="fill-[#174638] text-[#174638] sm:h-6 sm:w-6" />
               </div>
-              <p className="mb-3 font-serif text-base italic text-[#351D17] sm:mb-3.5 sm:text-xl">Loading Our Website...</p>
+              <p className="mb-3 font-serif text-base italic text-[#182D28] sm:mb-3.5 sm:text-xl">Loading Our Website...</p>
               <div className="flex items-center gap-2.5 sm:gap-3">
-                <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-[#E9D8C1] sm:h-3">
-                  <motion.div className="h-full rounded-full bg-[#760D19] shadow-[0_0_12px_rgba(118,13,25,0.58)]" style={{ width: `${progress}%` }} transition={{ duration: 0.15 }} />
+                <div className="h-2.5 flex-1 overflow-hidden rounded-full bg-cream sm:h-3">
+                  <motion.div className="h-full rounded-full bg-[#174638] shadow-[0_0_12px_rgba(118,13,25,0.58)]" style={{ width: `${progress}%` }} transition={{ duration: 0.15 }} />
                 </div>
-                <span className="w-9 text-left text-xs font-bold tabular-nums text-[#681019] sm:w-11 sm:text-sm">{progress}%</span>
+                <span className="w-9 text-left text-xs font-bold tabular-nums text-[#174638] sm:w-11 sm:text-sm">{progress}%</span>
               </div>
             </motion.div>
           </div>

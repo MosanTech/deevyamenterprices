@@ -3,10 +3,20 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+    color-scheme: light;
+    --page-background: #FAF8F3;
+    --surface: #FFFFFF;
+    --forest: #174638;
+    --heading: #182D28;
+    --champagne: #C4A36A;
+    --ocean: #0089AC;
+    --secondary-background: #EAE4D9;
+  }
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-  body { @apply bg-ivory font-sans text-bark antialiased overflow-x-hidden; }
-  h1, h2, h3, h4 { @apply font-serif text-forest; letter-spacing: -0.01em; }
-  :focus-visible { outline: 2px solid #B8934A; outline-offset: 3px; border-radius: 6px; }
+  body { @apply bg-ivory font-sans text-bark antialiased overflow-x-hidden; background-color: var(--page-background); }
+  h1, h2, h3, h4 { @apply font-serif text-heading; letter-spacing: -0.01em; }
+  :focus-visible { outline: 2px solid var(--ocean); outline-offset: 3px; border-radius: 6px; }
 }
 
 @layer components {
