@@ -13,6 +13,7 @@ const productImages = Object.values(
 
 const randomBetween = (min, max) => min + Math.random() * (max - min)
 const randomInt = (min, max) => Math.floor(randomBetween(min, max + 1))
+const pagesWithoutPackagingTransition = new Set(['/', '/about', '/contact'])
 
 function createProducts(isMobile, images) {
   const count = isMobile ? randomInt(6, 10) : randomInt(12, 18)
@@ -106,7 +107,13 @@ export default function PackagingPageTransition() {
 
   useEffect(() => {
     if (previousPathname.current === pathname) return
+    const fromPathname = previousPathname.current
     previousPathname.current = pathname
+    if (pagesWithoutPackagingTransition.has(fromPathname) || pagesWithoutPackagingTransition.has(pathname)) {
+      window.clearTimeout(cleanupTimer.current)
+      setProducts([])
+      return
+    }
     if (reduceMotion) {
       window.clearTimeout(cleanupTimer.current)
       setProducts([])
