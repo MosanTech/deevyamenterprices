@@ -556,7 +556,7 @@ function AnnouncementBar() {
 function Logos({ compact = false }) {
   const h = compact ? 'h-8 sm:h-10' : 'h-11 xl:h-14'
   return (
-    <Link to={ROUTES.home} aria-label="Divyam Enterprises and ADPS Packaging Co, home" className="flex shrink-0 items-center gap-3">
+    <Link to={ROUTES.home} aria-label="Divyam Enterprises and ADPS Packaging Co, home" className="flex shrink-0 items-center gap-0 sm:gap-3">
       <img
         src={divyamLogo}
         alt="Divyam Enterprises, Total Solution of Hospitality Industry"
@@ -566,7 +566,7 @@ function Logos({ compact = false }) {
       <img
         src={adpsLogo}
         alt="ADPS Packaging Co"
-        className={`${h} w-auto object-contain transition-all duration-500`}
+        className={`${h} -ml-4 w-auto object-contain transition-all duration-500 sm:ml-0`}
       />
     </Link>
   )

@@ -47,7 +47,7 @@ export default function ClientsMarquee() {
           {clients.map((client) => (
             <motion.div
               key={client.name}
-              whileHover={{ y: -4, scale: 1.035 }}
+              whileHover={{ y: -4, scale: 1.06 }}
               className="
                 group mx-1 flex h-[68px] w-[104px] shrink-0
                 items-center justify-center
@@ -65,7 +65,7 @@ export default function ClientsMarquee() {
                 className="
                   max-h-[48px] max-w-full object-contain
                   transition-transform duration-500
-                  group-hover:scale-105
+                  group-hover:scale-110
                   sm:max-h-[78px]
                   lg:max-h-[90px]
                 "
@@ -109,10 +109,6 @@ export default function ClientsMarquee() {
           width: max-content;
           animation: clients-infinite 55s linear infinite;
           will-change: transform;
-        }
-
-        .clients-marquee:hover {
-          animation-play-state: paused;
         }
 
         @keyframes clients-infinite {
