@@ -7,6 +7,7 @@ import CollaborationForm from '../../components/contact/CollaborationForm'
 import BulkOrderForm from '../../components/contact/BulkOrderForm'
 import ContactDetails from '../../components/contact/ContactDetails'
 import SEO from '../../components/common/SEO'
+import MagneticButton from '../../components/common/MagneticButton'
 
 export default function ContactPage() {
   const [selected, setSelected] = useState(null)
@@ -60,13 +61,13 @@ export default function ContactPage() {
                         <h3 className="font-serif text-2xl leading-snug sm:text-3xl">{active.heading}</h3>
                         <p className="mt-2 max-w-xl text-[15px] leading-relaxed text-bark/75">{active.intro}</p>
                       </div>
-                      <button
+                      <MagneticButton
                         type="button"
                         onClick={() => setSelected(null)}
                         className="shrink-0 rounded-full border border-sand px-4 py-2 text-sm text-bark transition-colors hover:border-[#174638] hover:text-[#174638]"
                       >
                         Change enquiry
-                      </button>
+                      </MagneticButton>
                     </div>
                     <p className="mb-6 mt-5 text-sm text-bark-soft">
                       Fields marked <span aria-hidden="true" className="text-gold-deep">*</span>

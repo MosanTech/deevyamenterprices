@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
-import { Heart } from 'lucide-react'
+import LiquidHeart from '../wishlist/LiquidHeart'
+import MagneticButton from '../common/MagneticButton'
 import { SITE_CONFIG } from '../../data/siteConfig'
 import { useWishlist } from '../../lib/wishlist'
 import { formatNumber, formatPrice, getCategory, getProductImages, getStartingPrice } from '../../lib/products'
@@ -49,15 +50,15 @@ export default function ProductCard({ product }) {
         </div>
       </Link>
 
-      <button
+      <MagneticButton
         type="button"
         onClick={() => toggle(product.slug)}
         aria-pressed={liked}
         aria-label={liked ? `Remove ${product.name} from liked products` : `Add ${product.name} to liked products`}
-        className="absolute right-2 top-2 flex h-9 w-9 items-center justify-center rounded-full bg-ivory/90 text-forest shadow-soft backdrop-blur transition-colors hover:bg-ivory focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
+        className="absolute right-2 top-2 flex h-9 w-9 items-center justify-center rounded-full border border-white/70 bg-white/65 text-[#671C29] shadow-soft backdrop-blur-md transition-transform duration-200 hover:scale-105 hover:bg-white/85 focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
       >
-        <Heart size={18} strokeWidth={1.8} className={liked ? 'fill-gold-deep text-gold-deep' : ''} />
-      </button>
+        <LiquidHeart active={liked} size={18} />
+      </MagneticButton>
     </article>
   )
 }

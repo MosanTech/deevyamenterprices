@@ -505,6 +505,8 @@ import divyamLogo from '../../assets/logos/divyam-logo.webp'
 import adpsLogo from '../../assets/logos/adps-logo.webp'
 import { categories, categoryGroups } from '../../data/categories'
 import { useWishlist } from '../../lib/wishlist'
+import LiquidHeart from '../wishlist/LiquidHeart'
+import MagneticButton from '../common/MagneticButton'
 import { ease } from '../../lib/motion'
 
 /* ---------- Easy settings: change routes / text here ---------- */
@@ -597,12 +599,12 @@ function SearchBar({ className = '', autoFocus = false, onDone }) {
         placeholder="Search paper cups, bags, containers..."
         className="h-11 w-full rounded-full border border-sand bg-cream pl-11 pr-24 text-sm text-bark outline-none transition focus:border-[#174638] focus:bg-ivory focus:ring-2 focus:ring-[#174638]/15"
       />
-      <button
+      <MagneticButton
         type="submit"
-        className="absolute right-1.5 top-1/2 h-8 -translate-y-1/2 rounded-full bg-[#174638] px-4 text-xs font-medium text-ivory transition-colors hover:bg-[#12382E] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#174638]"
+        className="absolute right-1.5 top-[calc(50%-1rem)] h-8 rounded-full bg-[#174638] px-4 text-xs font-medium text-ivory transition-colors hover:bg-[#12382E] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#174638]"
       >
         Search
-      </button>
+      </MagneticButton>
     </form>
   )
 }
@@ -611,12 +613,13 @@ function SearchBar({ className = '', autoFocus = false, onDone }) {
 function LikeButton({ className = '' }) {
   const { count } = useWishlist()
   return (
-    <Link
+    <MagneticButton
+      as={Link}
       to={ROUTES.wishlist}
       aria-label={count ? `Liked products, ${count} saved` : 'Liked products'}
       className={`relative flex h-11 w-11 items-center justify-center rounded-full text-[#174638] transition-colors hover:bg-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#174638] ${className}`}
     >
-      <Heart size={22} strokeWidth={1.8} className={count ? 'fill-gold/30' : ''} />
+      <LiquidHeart active={count > 0} size={22} />
       <AnimatePresence>
         {count > 0 && (
           <motion.span
@@ -630,7 +633,7 @@ function LikeButton({ className = '' }) {
           </motion.span>
         )}
       </AnimatePresence>
-    </Link>
+    </MagneticButton>
   )
 }
 
@@ -811,13 +814,14 @@ function MobileDrawer({ open, onClose }) {
             </div>
 
             <div className="border-t border-sand p-4">
-              <Link
+              <MagneticButton
+                as={Link}
                 to={ROUTES.customize}
                 onClick={onClose}
                 className="block rounded-full bg-[#174638] px-6 py-3.5 text-center text-sm font-medium text-ivory transition-colors hover:bg-[#12382E]"
               >
                 Customize Order
-              </Link>
+              </MagneticButton>
             </div>
           </motion.aside>
         </>
@@ -934,12 +938,13 @@ export default function Navbar() {
               {mobileSearch ? <X size={22} /> : <Search size={22} strokeWidth={1.8} />}
             </button>
             <LikeButton />
-            <Link
+            <MagneticButton
+              as={Link}
               to={ROUTES.customize}
               className="ml-2 hidden whitespace-nowrap rounded-full bg-[#174638] px-5 py-2.5 text-sm font-medium text-ivory transition-colors hover:bg-[#12382E] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#174638] xl:inline-block"
             >
               Bulk Enquiry
-            </Link>
+            </MagneticButton>
           </div>
         </div>
 

@@ -1,12 +1,14 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { Check, ChevronRight, Heart } from 'lucide-react'
+import { Check, ChevronRight } from 'lucide-react'
 import ProductGallery from '../../components/products/ProductGallery'
 import OrderForm from '../../components/products/OrderForm'
 import ProductCard from '../../components/products/ProductCard'
 import { SITE_CONFIG } from '../../data/siteConfig'
 import SEO from '../../components/common/SEO'
 import { useWishlist } from '../../lib/wishlist'
+import LiquidHeart from '../../components/wishlist/LiquidHeart'
+import MagneticButton from '../../components/common/MagneticButton'
 import {
   formatNumber,
   formatPrice,
@@ -83,15 +85,15 @@ export default function ProductDetail() {
               <span className="italic text-[#826638]">{productTitleAccent}</span>{' '}
               {productTitleRest.join(' ')}
             </h1>
-            <button
+            <MagneticButton
               type="button"
               onClick={() => toggle(product.slug)}
               aria-pressed={liked}
               aria-label={liked ? 'Remove from liked products' : 'Add to liked products'}
-              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-sand text-forest transition-colors hover:bg-cream focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
+              className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-white/70 bg-white/55 text-[#671C29] shadow-soft backdrop-blur-md transition-transform duration-200 hover:scale-105 hover:bg-white/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-forest"
             >
-              <Heart size={20} strokeWidth={1.8} className={liked ? 'fill-gold-deep text-gold-deep' : ''} />
-            </button>
+              <LiquidHeart active={liked} size={20} />
+            </MagneticButton>
           </div>
 
           {product.sku && <p className="mt-1 text-xs text-bark-soft">SKU: {product.sku}</p>}

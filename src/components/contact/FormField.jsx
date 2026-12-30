@@ -1,4 +1,5 @@
 import { Check, ChevronDown, Mail } from 'lucide-react'
+import MagneticButton from '../common/MagneticButton'
 import { CONTACT, whatsappLink } from './contactInfo'
 
 /* Shared building blocks for both enquiry forms. */
@@ -93,13 +94,13 @@ export function FormGroup({ title, children }) {
 export function SubmitRow({ children }) {
   return (
     <div className="border-t border-sand pt-6">
-      <button
+      <MagneticButton
         type="submit"
         className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[#174638] px-8 py-3.5 text-sm font-medium text-ivory transition-colors hover:bg-[#12382E] sm:w-auto"
       >
         <Mail size={17} aria-hidden="true" />
         {children}
-      </button>
+      </MagneticButton>
       <p className="mt-3 max-w-lg text-[13px] leading-relaxed text-bark-soft">
         This opens a pre-filled email draft. Your enquiry is sent only after you send that email.
       </p>

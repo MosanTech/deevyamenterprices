@@ -2,6 +2,7 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
+import MagneticButton from '../common/MagneticButton'
 
 import aboutHeroBg from '../../assets/hero/about-hero-bg.png'
 
@@ -71,20 +72,22 @@ export default function AboutHero() {
             transition={{ duration: 0.7, delay: 0.4 }}
             className="mt-8 flex flex-wrap gap-4"
           >
-            <Link
+            <MagneticButton
+              as={Link}
               to="/about#manufacturing"
               className="inline-flex items-center gap-3 rounded-full bg-[#D9C89F] px-7 py-3 text-sm font-semibold text-[#182D28] transition-all duration-300 hover:bg-[#826638]"
             >
               Our Story
               <ArrowRight size={17} />
-            </Link>
+            </MagneticButton>
 
-            <Link
+            <MagneticButton
+              as={Link}
               to="/contact"
               className="inline-flex items-center rounded-full bg-[#D9C89F] px-7 py-3 text-sm font-semibold text-[#182D28] transition-all duration-300 hover:bg-[#826638]"
             >
               Contact Us
-            </Link>
+            </MagneticButton>
           </motion.div>
         </div>
       </div>

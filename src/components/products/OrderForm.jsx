@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { MessageCircle } from 'lucide-react'
+import MagneticButton from '../common/MagneticButton'
 import { SITE_CONFIG } from '../../data/siteConfig'
 import { buildWhatsAppLink, formatNumber, formatPrice } from '../../lib/products'
 
@@ -171,12 +172,12 @@ export default function OrderForm({ product, variant }) {
         </p>
       )}
 
-      <button
+      <MagneticButton
         type="submit"
         className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-forest px-6 py-3.5 text-sm font-medium text-ivory transition-colors hover:bg-forest-soft focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest"
       >
         <MessageCircle size={18} aria-hidden="true" /> Send order on WhatsApp
-      </button>
+      </MagneticButton>
 
       {whatsAppLink && (
         <p className="mt-3 text-sm text-bark-soft" role="status">

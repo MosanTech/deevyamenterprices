@@ -4,6 +4,7 @@ import { Routes, Route } from 'react-router-dom'
 
 import MainLayout from './components/layout/MainLayout'
 import Preloader from './components/common/Preloader'
+import PackagingPageTransition from './components/common/PackagingPageTransition'
 
 import Home from './pages/Home/Home'
 import About from './pages/About/About'
@@ -25,6 +26,7 @@ export default function App() {
     <>
       {/* Website Intro / Preloader */}
       {loading && <Preloader onComplete={finishLoading} />}
+      <PackagingPageTransition />
 
       {/* Existing Website Routes */}
       <Routes>
