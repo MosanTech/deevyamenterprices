@@ -77,7 +77,7 @@ export default function JourneySection() {
           {/* Desktop connecting dotted line */}
           <div className="absolute left-[12.5%] right-[12.5%] top-[32px] hidden border-t border-dotted border-[#826638] md:block" />
 
-          <div className="grid grid-cols-2 gap-x-3 gap-y-6 sm:gap-x-5 md:grid-cols-4 md:gap-3">
+          <div className="grid grid-cols-2 gap-3 sm:gap-x-5 sm:gap-y-6 md:grid-cols-4 md:gap-3">
             {milestones.map((item, index) => {
               const Icon = item.icon
 
@@ -91,11 +91,11 @@ export default function JourneySection() {
                     duration: 0.6,
                     delay: index * 0.15,
                   }}
-                  className="relative z-10 flex min-w-0 items-center gap-2.5 sm:gap-3 md:flex-col md:gap-0 md:text-center"
+                  className="relative z-10 flex min-w-0 flex-col items-start gap-2 rounded-2xl border border-[#E5DFD2] bg-white/70 p-3 shadow-[0_8px_24px_rgba(24,45,40,0.04)] sm:flex-row sm:items-center sm:gap-3 sm:border-0 sm:bg-transparent sm:p-0 sm:shadow-none md:flex-col md:gap-0 md:text-center"
                 >
                   {/* Icon circle */}
-                  <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-forest text-gold-light shadow-soft transition-transform duration-300 hover:scale-110 sm:h-14 sm:w-14 md:h-16 md:w-16">
-                    <Icon size={22} strokeWidth={1.7} className="sm:h-[25px] sm:w-[25px]" />
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-forest text-gold-light shadow-soft transition-transform duration-300 hover:scale-110 sm:h-14 sm:w-14 md:h-16 md:w-16">
+                    <Icon size={20} strokeWidth={1.7} className="sm:h-[25px] sm:w-[25px]" />
                   </div>
 
                   {/* Text */}

@@ -1,7 +1,9 @@
 import { Link, useSearchParams } from 'react-router-dom'
+import { Download } from 'lucide-react'
 import ProductCard from '../../components/products/ProductCard'
 import ProductFilters from '../../components/products/ProductFilters'
 import productPageBanner from '../../assets/productpagebanner/Eco-Friendly Packaging Showcase.png'
+import catalogPdf from '../../assets/catalog/Updated_Logo_Document.pdf'
 import { filterProducts, getCategory, getGroupFromSlug } from '../../lib/products'
 import SEO from '../../components/common/SEO'
 
@@ -30,7 +32,15 @@ export default function Products() {
             <span className="italic text-[#D9C89F]">{title.split(' ')[0]}</span>{' '}
             {title.split(' ').slice(1).join(' ')}
           </h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-white drop-shadow sm:text-lg">{intro}</p>
+          <p className="mt-3 max-w-2xl text-sm leading-relaxed text-white drop-shadow sm:mt-4 sm:text-lg">{intro}</p>
+          <a
+            href={catalogPdf}
+            download="Divyam-Product-Catalog.pdf"
+            className="mt-3 inline-flex min-h-8 items-center justify-center gap-1 rounded-full border border-[#D9C89F] bg-[#D9C89F] px-3 py-1.5 text-[11px] font-semibold text-[#182D28] shadow-lg transition duration-300 hover:-translate-y-0.5 hover:bg-[#E8D9B6] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:mt-6 sm:min-h-11 sm:gap-2 sm:px-7 sm:py-2.5 sm:text-base"
+          >
+            <Download size={13} className="sm:h-[17px] sm:w-[17px]" aria-hidden="true" />
+            Download Catalog
+          </a>
         </div>
         </div>
       </div>

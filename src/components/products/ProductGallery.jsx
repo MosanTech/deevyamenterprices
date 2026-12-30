@@ -41,7 +41,7 @@ export default function ProductGallery({ images, name }) {
     <div>
       <div className="relative" onPointerLeave={handlePointerLeave}>
         <div
-          className="relative aspect-square overflow-hidden rounded-2xl border border-sand/80 bg-white lg:cursor-crosshair"
+          className="relative aspect-square overflow-hidden rounded-2xl border border-sand/80 bg-white lg:cursor-zoom-in"
           onPointerMove={handlePointerMove}
         >
           <img
